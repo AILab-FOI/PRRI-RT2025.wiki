@@ -50,8 +50,75 @@ Dash ima kratki period hlađenja (cooldown).
 Igrač interagira s označenim elementima gledanjem u njih i pritiskom na tipku E (ili drugu odabranu tipku). Ovo se koristi za razgovor, aktiviranje mehanizama za rješavanje puzzli, otvaranje vrata i druge interakcije
 
 ## 2.2 Progresija igre 
-## 2.3 Izazovi i nagrade 
+Kako se napreduje kroz igru (nivoi, priča, itd.).
+
+Uvodni Nivo (Trippy Start):
+
+Prvi nivo igre počinje s dezorijentirajućim vizualnim efektima, uključujući nagle promjene FOV-a i izobličenja okoline.
+Kontrole kretanja i/ili nišanjenja mogu biti privremeno invertirane.
+Cilj ovog kratkog uvoda je uvesti igrača u situaciju buđenja na brodu i primanje prvih uputa. Vizualni efekti i kontrole se normaliziraju na drugom nivou.
+
+Nivoi (Levels):
+Igra se odvija kroz pet glavnih nivoa smještenih unutar svemirskog broda.
+
+* Level 1: Labirint s crvenim svjetlima. 
+ Neprijatelji: Mutirani štakori i klonovi posade. 
+ Cilj: Doći do mosta broda.
+
+* Level 2: Labirint s plavim svjetlima. 
+ Neprijatelji: Droidi računovođe i mutirani jazavci. 
+ Cilj: Doći do mosta broda.
+
+* Level 3: Labirint sa žutim svjetlima. 
+ Neprijatelji: Umorni madraci i fanatični toasteri. 
+ Cilj: Doći do mosta broda.
+
+* Level 4: Labirint s bijelim svjetlima.
+  Neprijatelji: Veliki paraziti. 
+ Cilj: Doći do mosta broda.
+
+* Level 5: Područje koje vodi do komandnog mosta s zeleno-žutim svjetlima. 
+ Neprijatelj: Vogon (Big Boss). 
+ Cilj: Poraziti Vogona.
+
+Priča (Story):
+Priča se odvija kroz dijaloge s Marvinom (robotskim glasom iz zvučnika) koji vodi Arthura kroz brod i daje mu upute.
+Napredak kroz nivoe prati narativ o spašavanju broda i oslobađanju posade od Vogona i preuzimatelja.
+Na kraju igre, nakon poraza Vogona, Arthur je proglašen kapetanom broda, što ga iznenađuje, a završava s njegovom karakterističnom željom za čajem.
+
+Mini-Boss: Moguće je uvesti mini-boss borbe prije susreta s glavnim bossom na kraju svakog seta nivoa (odluka ovisi o dizajnu svakog nivoa).
+
+Puzzle: Na nivoima će biti implementirane zagonetke koje je potrebno riješiti za napredak, često povezane s "space age" tehnologijom broda. Jedna od tih zagonetki bit će potrebna za otvaranje vrata na nekom od nivoa.
+Otključavanje nove puške: Nova oružja bit će dostupna igraču kroz istraživanje nivoa, kao nagrade za rješavanje zagonetki ili nakon poraza određenih neprijatelja
+
+## 2.3 Izazovi i nagrade
+Vrste izazova i nagrada za igrača. 
+
+Izazovi:
+* Borba protiv raznovrsnih neprijatelja: Suočavanje s mutiranim štakorima, klonovima posade, droidima računovođama, mutiranim jazavcima (s kuglom smrada), umornim madracima, fanatičnim tosterima i velikim parazitima, svaki sa svojim jedinstvenim napadima i ponašanjem.
+
+* Rješavanje zagonetki: Korištenje logike i interakcija s okolinom za prevladavanje prepreka i otvaranje prolaza.
+
+* Snalaženje u labirintskom okruženju: Navigacija kroz isprepletene prostorije svemirskog broda.
+
+* Borba protiv bossa (Vogon) i eventualnih mini-bossova: Suočavanje s moćnijim neprijateljima koji zahtijevaju strateško korištenje oružja i izmicanja.
+
+* Uvodni nivo s dezorijentirajućim efektima i invertnim kontrolama: Prevladavanje početne zbunjenosti.
+
+Nagrade:
+* Napredak u priči i otključavanje novih nivoa: Uspješno prolazak kroz nivoe i interakcija s Marvinom vode do napretka u narativu i otključavaju pristup novim dijelovima broda.
+
+* Pristup novim oružjima: Pronalaženje ili dobivanje dodatnih oružja s različitim funkcijama.
+
+* Power-upovi: Pronalaženje privremenih poboljšanja kao što su regeneracija zdravlja, dvostruka šteta (na 5-10 sekundi) i neranjivost (na kraće vrijeme).
+
+* Završetak priče: Uspješno spašavanje broda i oslobađanje posade.
+
+Dodatne mogućnosti (ako se implementiraju):
+Endless Mode: Ako se implementira, nagrade bi uključivale bilježenje rezultata na semaforu (scoreboard) na temelju vremena preživljavanja i broja uništenih neprijatelja. Tijekom endless moda, mogla bi postojati postupna regeneracija zdravlja kako bi se produžilo preživljavanje.
+ 
 ## 2.4 Sučelje i korisničko iskustvo 
+
 
 # 3. Priča i okruženje 
 ## 3.1 Naratva 
