@@ -27,6 +27,28 @@ Igra je dizajnirana za: <br>
 
 # 2. Igranje 
 ## 2.1 Osnovne mehanike 
+Ovaj odjeljak opisuje temeljne interakcije i sustave koji čine srž igranja iz perspektive prvog lica.
+1. Kretanje:
+Igrač kontrolira kretanje u  prostoru (renderiranom pomoću RayTracinga) iz perspektive prvog lica koristeći tipke W, A, S, D.
+* W: Kretanje naprijed.
+* S: Kretanje nazad.
+* A: Kretanje ulijevo.
+* D: Kretanje udesno.
+
+2. Kontrola pogleda: 
+Pogled igrača kontrolira se pomicanjem miša. Horizontalno pomicanje miša mijenja orijentaciju kamere (pogleda) lika. Vertikalno pomicanje ne postoji.
+3. Pucanje:
+Igrač puca iz trenutno opremljenog oružja pritiskom na lijevu tipku miša.
+Smjer pucnja određen je trenutnom orijentacijom kamere (pogleda igrača).
+Različita oružja imat će različite karakteristike (brzina paljbe, oštećenje, tip projektila, potrošnja streljiva, animacije prvog lica, "space age" dizajn). Dodatna oružja bi mogla uključivati sačmaricu, snajper, lanser projektila i druga tematski prikladna oružja.
+
+4. Izmicanje (Dash):
+Pritiskom na tipku Space igrač izvodi brzi kratki trzaj (dash) u smjeru u kojem se trenutno kreće.
+Dash ima kratki period hlađenja (cooldown).
+
+5. Interakcija s okolinom (Interaction):
+Igrač interagira s označenim elementima gledanjem u njih i pritiskom na tipku E (ili drugu odabranu tipku). Ovo se koristi za razgovor, aktiviranje mehanizama za rješavanje puzzli, otvaranje vrata i druge interakcije
+
 ## 2.2 Progresija igre 
 ## 2.3 Izazovi i nagrade 
 ## 2.4 Sučelje i korisničko iskustvo 
