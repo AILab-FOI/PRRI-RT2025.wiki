@@ -2,3 +2,32 @@
 Ovaj dokument predstavlja Game Design Document (GDD) za Galaxy’s Doom, retro-futurističku FPS igru s implementiranim RayTracing algoritmom za realistične svjetlosne efekte. Igra je inspirirana klasičnim naslovima poput Doom (1993) i tematikom iz knjige The Hitchhiker’s Guide to the Galaxy, kombinirajući humor, znanstvenu fantastiku i dinamičnu akciju.
 U igri preuzimate ulogu Arthura Denta, nespretnog putnika kroz svemir koji se suočava s birokratskim tiranima, Vogonima, i njihovim bizarnim podanicima na brodu Beskonačna Beznađe. Igra koristi prikaz iz prvog lica, različite vrste oružja i neprijatelja te interaktivne elemente i zagonetke povezane s tematikom igre. Razvijena u Pythonu s Pygame okvirom, igra donosi spoj klasične pikselizirane estetike i modernih svjetlosnih efekata.
 GDD dokument detaljno razrađuje mehanike igre, vizualni i zvučni dizajn, tehničke specifikacije, kao i plan razvoja i strategiju monetizacije. Cilj igre je ponuditi dinamičan FPS gameplay uz naglašeni humor i apsurd, ostajući vjeran izvornom materijalu.
+
+**Ključne riječi:** FPS; RayTracing; Python; Pygame; space age; znanstvena fantastika; The Hitchhiker’s Guide to the Galaxy; retro-futurizam; birokracija; humor. 
+
+# Uvod 
+## Koncept igre 
+**Galaxy’s Doom** je **retro-futuristička FPS igra** s implementacijom **RayTracing tehnologije**, razvijena u **Pythonu i Pygameu**. Inspirirana je klasičnim pucačinama iz 90-ih poput** Dooma (1993)**, ali s dodatkom znanstveno-fantastične satire iz **The Hitchhiker’s Guide to the Galaxy.**
+
+Igra prati **Arthura Denta**, nesretnog putnika kroz svemir, koji se nađe zarobljen na brodu **Beskonačna Beznađe**, gdje se mora boriti protiv **Vogona**, birokratskih tirana, i njihovih apsurdnih stvorenja. Kroz niz akcijskih razina, igrači će koristiti **različita oružja**, rješavati **zagonetke inspirirane administrativnim procedurama** i istraživati svijet u prvom licu, dok uživaju u **apsurdnom humoru** i kaotičnoj atmosferi.
+
+## Jedinstvenost 
+Ono što Galaxy’s Doom čini posebnom je** kombinacija klasične FPS mehanike, RayTracing osvjetljenja i humoristične SF priče.**
+•	**RayTracing u retro stilu** – Iako igra koristi pikseliziranu estetiku, osvjetljenje je napredno i realističko, donoseći novi vizualni doživljaj u klasični FPS format.
+•	**Apsurdni humor **– Inspiriran djelima Douglasa Adamsa, igra nudi satiričan pogled na birokraciju, s neprijateljima poput droida računovođa i Vogonskih administrativnih zapisa koji eksplodiraju u lice.
+•	**Interaktivne zagonetke** – Osim borbe, igrači će se morati snalaziti kroz administrativne prepreke, poput popunjavanja formulara za otvaranje vrata ili borbe s AI recepcionerima.
+•	**Stilizirana space-age estetika **– Vizuali kombiniraju neonske boje, reflektivne metalne površine i retro futurizam kako bi stvorili jedinstvenu atmosferu.
+
+## Ciljana publika 
+Igra je dizajnirana za:
+•	**Ljubitelje klasičnih FPS igara **– Igrači koji uživaju u brzom, old-school napucavanju pronaći će poznate mehanike uz novi vizualni štih.
+•	**Obožavatelje znanstvene fantastike i satire** – Fanovi The Hitchhiker’s Guide to the Galaxy, Futurame i Terryja Pratchetta cijenit će humor i tematske reference.
+•	**Programere i entuzijaste RayTracing tehnologije** – Igra nudi zanimljivu implementaciju RayTracing efekata u retro vizualnom okruženju, što je rijetkost među indie FPS naslovima.
+•	**Casual i hardcore igrače** – Igra omogućuje prilagodbu težine, od jednostavnog istraživanja do izazovnih borbi protiv Vogonske administracije.
+
+# Igranje 
+## Osnovne mehanike 
+## Progresija igre 
+## Izazovi i nagrade 
+## Sučelje i korisničko iskustvo 
+
