@@ -19,7 +19,7 @@ Ono što Galaxy’s Doom čini posebnom je **kombinacija klasične FPS mehanike,
 •	**Stilizirana space-age estetika** – Vizuali kombiniraju neonske boje, reflektivne metalne površine i retro futurizam kako bi stvorili jedinstvenu atmosferu.<br>
 
 ## Ciljana publika 
-Igra je dizajnirana za:
+Igra je dizajnirana za: <br>
 •	**Ljubitelje klasičnih FPS igara** – Igrači koji uživaju u brzom, old-school napucavanju pronaći će poznate mehanike uz novi vizualni štih. <br>
 •	**Obožavatelje znanstvene fantastike i satire** – Fanovi The Hitchhiker’s Guide to the Galaxy, Futurame i Terryja Pratchetta cijenit će humor i tematske reference.<br>
 •	**Programere i entuzijaste RayTracing tehnologije** – Igra nudi zanimljivu implementaciju RayTracing efekata u retro vizualnom okruženju, što je rijetkost među indie FPS naslovima.<br>
@@ -30,4 +30,60 @@ Igra je dizajnirana za:
 ## Progresija igre 
 ## Izazovi i nagrade 
 ## Sučelje i korisničko iskustvo 
+
+# Priča i okruženje 
+## Naratva 
+## Postavke svijeta 
+## Likovi 
+
+# Vizuali 
+## Vizualni stil 
+## Dizajn likova 
+## Dizajn okruženja 
+
+# Zvuk i glazba 
+## Zvučni efekti 
+## Glazab 
+
+# Tehnički opis 
+## Stroj igre 
+## Platforme 
+## Sustavski zahtjevi 
+## Arhitektura igre 
+## Mrežna komponenta 
+## Alati i eksterne biblioteke 
+## Optimizacija i performanse 
+## Sigurnost i zaštita podataka 
+
+# Plan razvoja 
+## Ključne točke 
+Glavni cilj: Razviti igru prema zadanim specifikacijama u roku od 10 tjedana. <br> 
+**Specifični ciljevi:** <br> 
+• Razviti funkcionalnu i stabilnu verziju igre. <br>
+• Implementirati sve ključne mehanike igre. <br>
+• Osigurati kvalitetan dizajn i korisničko iskustvo. <br>
+• Pripremiti i objaviti igru na platformi itch.io. <br>
+• Dokumentirati razvoj u GitHub repozitoriju. <br>
+• Izraditi završnu prezentaciju projekta. <br>
+
+
+
+
+
+## Pregled proračuna 
+## Analiza rizika 
+
+# Marketing i monetizacija 
+## Marketinška strategija 
+## Strategija monetizacije 
+
+#Dodaci 
+•	Reference: Inspiracija iz Doom (1993), Quake i The Hitchhiker’s Guide to the Galaxy. <br>
+•	Izvori i licence:
+•	PyGame (open-source)<br>
+•	Besplatni zvučni i vizualni resursi iz Creative Commons baze.<br>
+•	Rječnik: FPS – First Person Shooter, RayTracing – Algoritam za simulaciju svjetlosnih efekata.<br>
+•	Dnevnik promjena: Verzija 1.0 – Početna verzija GDD dokumenta.<br>
+
+
 
