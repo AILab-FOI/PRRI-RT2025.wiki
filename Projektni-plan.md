@@ -54,6 +54,7 @@
 | Laura Benić        | Dizajner grafike i tester      | Kreiranje vizualnog identiteta igre, UI/UX dizajn. Testiranje igre, izvještavanje o bugovima. |
 <br> 
 # 7. Rizici i mjere ublažavanja
+
 | Rizik                                      | Vjerojatnost | Utjecaj | Mjere ublažavanja |
 |--------------------------------------------|-------------|---------|--------------------|
 | Kašnjenje u razvoju                        | Srednja     | Visok   | Redoviti sastanci, praćenje gantograma. |
