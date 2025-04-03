@@ -12,15 +12,15 @@ GDD dokument detaljno razrađuje mehanike igre, vizualni i zvučni dizajn, tehni
 Igra prati **Arthura Denta**, nesretnog putnika kroz svemir, koji se nađe zarobljen na brodu **Beskonačna Beznađe** , gdje se mora boriti protiv **Vogona** , birokratskih tirana, i njihovih apsurdnih stvorenja. Kroz niz akcijskih razina, igrači će koristiti **različita oružja** , rješavati **zagonetke inspirirane administrativnim procedurama** i istraživati svijet u prvom licu, dok uživaju u **apsurdnom humoru** i kaotičnoj atmosferi.
 
 ## Jedinstvenost 
-Ono što Galaxy’s Doom čini posebnom je ** kombinacija klasične FPS mehanike, RayTracing osvjetljenja i humoristične SF priče.** <br>
+Ono što Galaxy’s Doom čini posebnom je **kombinacija klasične FPS mehanike, RayTracing osvjetljenja i humoristične SF priče.** <br>
 •	**RayTracing u retro stilu** – Iako igra koristi pikseliziranu estetiku, osvjetljenje je napredno i realističko, donoseći novi vizualni doživljaj u klasični FPS format.<br>
-•	**Apsurdni humor ** – Inspiriran djelima Douglasa Adamsa, igra nudi satiričan pogled na birokraciju, s neprijateljima poput droida računovođa i Vogonskih administrativnih zapisa koji eksplodiraju u lice.<br>
+•	**Apsurdni humor** – Inspiriran djelima Douglasa Adamsa, igra nudi satiričan pogled na birokraciju, s neprijateljima poput droida računovođa i Vogonskih administrativnih zapisa koji eksplodiraju u lice.<br>
 •	**Interaktivne zagonetke** – Osim borbe, igrači će se morati snalaziti kroz administrativne prepreke, poput popunjavanja formulara za otvaranje vrata ili borbe s AI recepcionerima.<br>
-•	**Stilizirana space-age estetika ** – Vizuali kombiniraju neonske boje, reflektivne metalne površine i retro futurizam kako bi stvorili jedinstvenu atmosferu.<br>
+•	**Stilizirana space-age estetika** – Vizuali kombiniraju neonske boje, reflektivne metalne površine i retro futurizam kako bi stvorili jedinstvenu atmosferu.<br>
 
 ## Ciljana publika 
 Igra je dizajnirana za:
-•	**Ljubitelje klasičnih FPS igara **– Igrači koji uživaju u brzom, old-school napucavanju pronaći će poznate mehanike uz novi vizualni štih.
+•	**Ljubitelje klasičnih FPS igara** – Igrači koji uživaju u brzom, old-school napucavanju pronaći će poznate mehanike uz novi vizualni štih.
 •	**Obožavatelje znanstvene fantastike i satire** – Fanovi The Hitchhiker’s Guide to the Galaxy, Futurame i Terryja Pratchetta cijenit će humor i tematske reference.
 •	**Programere i entuzijaste RayTracing tehnologije** – Igra nudi zanimljivu implementaciju RayTracing efekata u retro vizualnom okruženju, što je rijetkost među indie FPS naslovima.
 •	**Casual i hardcore igrače** – Igra omogućuje prilagodbu težine, od jednostavnog istraživanja do izazovnih borbi protiv Vogonske administracije.
