@@ -120,9 +120,9 @@ Kako bi se osigurala optimalna izvedba čak i na starijim uređajima, koriste se
 ## 6.8 Sigurnost i zaštita podataka 
 S obzirom na to da je igra single-player, sigurnosni aspekti nisu ključni, no implementirat će se osnovne mjere:
 <br>
-Sigurno spremanje podataka: Spremljene igre će se pohranjivati u JSON formatu.
+**Sigurno spremanje podataka:** Spremljene igre će se pohranjivati u JSON formatu.
 <br>
-Provjera integriteta datoteka: Implementacija jednostavnog hash algoritma kako bi se spriječila neovlaštena izmjena ključnih datoteka.
+**Provjera integriteta datoteka:** Implementacija jednostavnog hash algoritma kako bi se spriječila neovlaštena izmjena ključnih datoteka.
  
 
 # 7. Plan razvoja 
