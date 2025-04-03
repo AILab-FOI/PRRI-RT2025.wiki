@@ -7,7 +7,7 @@ GDD dokument detaljno razrađuje mehanike igre, vizualni i zvučni dizajn, tehni
 
 # Uvod 
 ## Koncept igre 
-**Galaxy’s Doom** je **retro-futuristička FPS igra** s implementacijom **RayTracing tehnologije** , razvijena u **Pythonu i Pygameu**. Inspirirana je klasičnim pucačinama iz 90-ih poput ** Dooma (1993)** , ali s dodatkom znanstveno-fantastične satire iz **The Hitchhiker’s Guide to the Galaxy.**
+**Galaxy’s Doom** je **retro-futuristička FPS igra** s implementacijom **RayTracing tehnologije** , razvijena u **Pythonu i Pygameu**. Inspirirana je klasičnim pucačinama iz 90-ih poput **Dooma (1993)** , ali s dodatkom znanstveno-fantastične satire iz **The Hitchhiker’s Guide to the Galaxy.**
 
 Igra prati **Arthura Denta**, nesretnog putnika kroz svemir, koji se nađe zarobljen na brodu **Beskonačna Beznađe** , gdje se mora boriti protiv **Vogona** , birokratskih tirana, i njihovih apsurdnih stvorenja. Kroz niz akcijskih razina, igrači će koristiti **različita oružja** , rješavati **zagonetke inspirirane administrativnim procedurama** i istraživati svijet u prvom licu, dok uživaju u **apsurdnom humoru** i kaotičnoj atmosferi.
 
@@ -20,10 +20,10 @@ Ono što Galaxy’s Doom čini posebnom je **kombinacija klasične FPS mehanike,
 
 ## Ciljana publika 
 Igra je dizajnirana za:
-•	**Ljubitelje klasičnih FPS igara** – Igrači koji uživaju u brzom, old-school napucavanju pronaći će poznate mehanike uz novi vizualni štih.
-•	**Obožavatelje znanstvene fantastike i satire** – Fanovi The Hitchhiker’s Guide to the Galaxy, Futurame i Terryja Pratchetta cijenit će humor i tematske reference.
-•	**Programere i entuzijaste RayTracing tehnologije** – Igra nudi zanimljivu implementaciju RayTracing efekata u retro vizualnom okruženju, što je rijetkost među indie FPS naslovima.
-•	**Casual i hardcore igrače** – Igra omogućuje prilagodbu težine, od jednostavnog istraživanja do izazovnih borbi protiv Vogonske administracije.
+•	**Ljubitelje klasičnih FPS igara** – Igrači koji uživaju u brzom, old-school napucavanju pronaći će poznate mehanike uz novi vizualni štih. <br>
+•	**Obožavatelje znanstvene fantastike i satire** – Fanovi The Hitchhiker’s Guide to the Galaxy, Futurame i Terryja Pratchetta cijenit će humor i tematske reference.<br>
+•	**Programere i entuzijaste RayTracing tehnologije** – Igra nudi zanimljivu implementaciju RayTracing efekata u retro vizualnom okruženju, što je rijetkost među indie FPS naslovima.<br>
+•	**Casual i hardcore igrače** – Igra omogućuje prilagodbu težine, od jednostavnog istraživanja do izazovnih borbi protiv Vogonske administracije.<br>
 
 # Igranje 
 ## Osnovne mehanike 
