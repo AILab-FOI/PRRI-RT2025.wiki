@@ -5,58 +5,58 @@ GDD dokument detaljno razrađuje mehanike igre, vizualni i zvučni dizajn, tehni
 
 **Ključne riječi:** FPS; RayTracing; Python; Pygame; space age; znanstvena fantastika; The Hitchhiker’s Guide to the Galaxy; retro-futurizam; birokracija; humor. 
 
-# Uvod 
-## Koncept igre 
+# 1.Uvod 
+## 1.1 Koncept igre 
 **Galaxy’s Doom** je **retro-futuristička FPS igra** s implementacijom **RayTracing tehnologije** , razvijena u **Pythonu i Pygameu**. Inspirirana je klasičnim pucačinama iz 90-ih poput **Dooma (1993)** , ali s dodatkom znanstveno-fantastične satire iz **The Hitchhiker’s Guide to the Galaxy.**
 
 Igra prati **Arthura Denta**, nesretnog putnika kroz svemir, koji se nađe zarobljen na brodu **Beskonačna Beznađe** , gdje se mora boriti protiv **Vogona** , birokratskih tirana, i njihovih apsurdnih stvorenja. Kroz niz akcijskih razina, igrači će koristiti **različita oružja** , rješavati **zagonetke inspirirane administrativnim procedurama** i istraživati svijet u prvom licu, dok uživaju u **apsurdnom humoru** i kaotičnoj atmosferi.
 
-## Jedinstvenost 
+## 1.2 Jedinstvenost 
 Ono što Galaxy’s Doom čini posebnom je **kombinacija klasične FPS mehanike, RayTracing osvjetljenja i humoristične SF priče.** <br>
 •	**RayTracing u retro stilu** – Iako igra koristi pikseliziranu estetiku, osvjetljenje je napredno i realističko, donoseći novi vizualni doživljaj u klasični FPS format.<br>
 •	**Apsurdni humor** – Inspiriran djelima Douglasa Adamsa, igra nudi satiričan pogled na birokraciju, s neprijateljima poput droida računovođa i Vogonskih administrativnih zapisa koji eksplodiraju u lice.<br>
 •	**Interaktivne zagonetke** – Osim borbe, igrači će se morati snalaziti kroz administrativne prepreke, poput popunjavanja formulara za otvaranje vrata ili borbe s AI recepcionerima.<br>
 •	**Stilizirana space-age estetika** – Vizuali kombiniraju neonske boje, reflektivne metalne površine i retro futurizam kako bi stvorili jedinstvenu atmosferu.<br>
 
-## Ciljana publika 
+## 1.3 Ciljana publika 
 Igra je dizajnirana za: <br>
 •	**Ljubitelje klasičnih FPS igara** – Igrači koji uživaju u brzom, old-school napucavanju pronaći će poznate mehanike uz novi vizualni štih. <br>
 •	**Obožavatelje znanstvene fantastike i satire** – Fanovi The Hitchhiker’s Guide to the Galaxy, Futurame i Terryja Pratchetta cijenit će humor i tematske reference.<br>
 •	**Programere i entuzijaste RayTracing tehnologije** – Igra nudi zanimljivu implementaciju RayTracing efekata u retro vizualnom okruženju, što je rijetkost među indie FPS naslovima.<br>
 •	**Casual i hardcore igrače** – Igra omogućuje prilagodbu težine, od jednostavnog istraživanja do izazovnih borbi protiv Vogonske administracije.<br>
 
-# Igranje 
-## Osnovne mehanike 
-## Progresija igre 
-## Izazovi i nagrade 
-## Sučelje i korisničko iskustvo 
+# 2. Igranje 
+## 2.1 Osnovne mehanike 
+## 2.2 Progresija igre 
+## 2.3 Izazovi i nagrade 
+## 2.4 Sučelje i korisničko iskustvo 
 
-# Priča i okruženje 
-## Naratva 
-## Postavke svijeta 
-## Likovi 
+# 3. Priča i okruženje 
+## 3.1 Naratva 
+## 3.2 Postavke svijeta 
+## 3.3 Likovi 
 
-# Vizuali 
-## Vizualni stil 
-## Dizajn likova 
-## Dizajn okruženja 
+# 4. Vizuali 
+## 4.1 Vizualni stil 
+## 4.2 Dizajn likova 
+## 4.3 Dizajn okruženja 
 
-# Zvuk i glazba 
-## Zvučni efekti 
-## Glazab 
+# 5. Zvuk i glazba 
+## 5.1 Zvučni efekti 
+## 5.2 Glazab 
 
-# Tehnički opis 
-## Stroj igre 
-## Platforme 
-## Sustavski zahtjevi 
-## Arhitektura igre 
-## Mrežna komponenta 
-## Alati i eksterne biblioteke 
-## Optimizacija i performanse 
-## Sigurnost i zaštita podataka 
+# 6. Tehnički opis 
+## 6.1 Stroj igre 
+## 6.2 Platforme 
+## 6.3 Sustavski zahtjevi 
+## 6.4 Arhitektura igre 
+## 6.5 Mrežna komponenta 
+## 6.6 Alati i eksterne biblioteke 
+## 6.7 Optimizacija i performanse 
+## 6.8 Sigurnost i zaštita podataka 
 
-# Plan razvoja 
-## Ključne točke 
+# 7. Plan razvoja 
+## 7.1 Ključne točke 
 Glavni cilj: Razviti igru prema zadanim specifikacijama u roku od 10 tjedana. <br> 
 **Specifični ciljevi:** <br> 
 • Razviti funkcionalnu i stabilnu verziju igre. <br>
@@ -80,11 +80,11 @@ Glavni cilj: Razviti igru prema zadanim specifikacijama u roku od 10 tjedana. <b
 | 9-12                       | Dokumentacija i priprema za objavu   | Dovršavanje GitHub repozitorija, itch.io stranice i tehničke dokumentacije. |
 | 12                         | Prezentacija projekta                | Predstavljanje igre i rezultata rada. |
 <br> 
-## Pregled proračuna 
+## 7.2 Pregled proračuna 
 Gruba procjena budžeta, uključujući softver, hardver i troškove rada.
--u fazi istrazivanja I razrade 
+-u fazi istrazivanja I razrade <br>
 
-## Analiza rizika 
+## 7.3 Analiza rizika 
 | Rizik                                      | Vjerojatnost | Utjecaj | Mjere ublažavanja |
 |--------------------------------------------|-------------|---------|--------------------|
 | Kašnjenje u razvoju                        | Srednja     | Visok   | Redoviti sastanci, praćenje gantograma. |
@@ -96,11 +96,11 @@ Gruba procjena budžeta, uključujući softver, hardver i troškove rada.
 | Član tima ne radi ili odustane             | Srednja     | Visok   | Raspodjela zadataka među ostalim članovima tima, osiguravanje fleksibilnosti u timu. |
 <br> 
 
-# Marketing i monetizacija 
-## Marketinška strategija 
-## Strategija monetizacije 
+# 8. Marketing i monetizacija 
+## 8.1 Marketinška strategija 
+## 8.2 Strategija monetizacije 
 
-#Dodaci 
+# 9. Dodaci 
 •	Reference: Inspiracija iz Doom (1993), Quake i The Hitchhiker’s Guide to the Galaxy. <br>
 •	Izvori i licence:
 •	PyGame (open-source)<br>
