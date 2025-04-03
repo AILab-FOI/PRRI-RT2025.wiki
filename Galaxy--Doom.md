@@ -118,7 +118,31 @@ Dodatne mogućnosti (ako se implementiraju):
 Endless Mode: Ako se implementira, nagrade bi uključivale bilježenje rezultata na semaforu (scoreboard) na temelju vremena preživljavanja i broja uništenih neprijatelja. Tijekom endless moda, mogla bi postojati postupna regeneracija zdravlja kako bi se produžilo preživljavanje.
  
 ## 2.4 Sučelje i korisničko iskustvo 
+Pregled sučelja i shema upravljanja. 
+Sučelje (HUD - Heads-Up Display):
+* Health bar: Grafički prikaz Arthurovog trenutnog zdravlja.
+* Prikaz trenutno odabranog oružja: Ikona ili tekstualni naziv trenutno aktivnog oružja.
+* Crosshair (Nišan): Statički nišan u središtu ekrana za ciljanje. (ukoliko se odlučimo za ovo i da li se paše uz dizajn) 
+* Interakcijski prompt: Tekstualna poruka (npr., "Pritisnite E za interakciju") kada je igrač u blizini interaktivnog objekta.
+* Tekstualni prozor za dijaloge: Prozor u kojem se prikazuje tekst dijaloga s Marvinom.
+* Indikator cooldown-a za Dash: Vizualni prikaz spremnosti mogućnosti izmicanja.
+* Dodatno za Endless Mode (ako postoji): Timer i prikaz trenutnog rezultata.
+* Prikaz power-upova: Ikone ili tekstualne oznake aktivnih power-upova i preostalog trajanja.
 
+Shema upravljanja (Control Scheme - Prvo lice):
+* Kretanje: WASD tipke.
+* Pogled/Ciljanje: Pomicanje miša (horizontalno).
+* Pucanje: Lijeva tipka miša.
+* Izmicanje (Dash): Tipka Space.
+* Interakcija: Tipka E.
+* Pauza/Izbornik: Tipka Escape (Esc).
+
+Korisničko iskustvo (UX):
+* Intuitivne kontrole prvog lica.
+* Jasne vizualne i audio povratne informacije o svim radnjama i događajima.
+* Responsivnost i fluidnost igre.
+* Čitljiv i pregledan HUD.
+* Komuniciranje trajanja i efekata power-upova.
 
 # 3. Priča i okruženje 
 ## 3.1 Naratva 
