@@ -68,6 +68,17 @@ Glavni cilj: Razviti igru prema zadanim specifikacijama u roku od 10 tjedana. <b
 
 ![Gatogram projekta](https://github.com/AILab-FOI/PRRI-RT2025/blob/main/resources/Online%20Gantt%2020250403.png) <br>
 
+| Tjedan (od početka nastave) | Aktivnost                             | Opis |
+|----------------------------|--------------------------------------|------|
+| 2                          | Planiranje i istraživanje            | Definiranje koncepta igre, raspodjela uloga, tehnička analiza. |
+| 3-12                       | Izrada GDD-a                        | Pisanje Game Design Documenta s ključnim detaljima. |
+| 3-4                        | Proučavanje prototipa               | Proučavanje dostupnog prototipa i upoznavanje s mehanikama. |
+| 4-11                       | Glavna implementacija               | Razrada igrivosti, grafike, zvuka i dodatnih mehanika. |
+| 4-11                       | Testiranje i ispravljanje grešaka   | Interno testiranje i optimizacija igre. |
+| 5-11                       | Integracija elemenata unutar projekta | Integracija između različitih elemenata projekta (koda, grafike, zvuka). |
+| 11                         | Završno testiranje                   | Finalno testiranje, evaluacija konačnog rješenja. |
+| 9-12                       | Dokumentacija i priprema za objavu   | Dovršavanje GitHub repozitorija, itch.io stranice i tehničke dokumentacije. |
+| 12                         | Prezentacija projekta                | Predstavljanje igre i rezultata rada. |
 
 
 ## Pregled proračuna 
