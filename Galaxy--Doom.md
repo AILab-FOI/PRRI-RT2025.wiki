@@ -79,10 +79,22 @@ Glavni cilj: Razviti igru prema zadanim specifikacijama u roku od 10 tjedana. <b
 | 11                         | Završno testiranje                   | Finalno testiranje, evaluacija konačnog rješenja. |
 | 9-12                       | Dokumentacija i priprema za objavu   | Dovršavanje GitHub repozitorija, itch.io stranice i tehničke dokumentacije. |
 | 12                         | Prezentacija projekta                | Predstavljanje igre i rezultata rada. |
-
-
+<br> 
 ## Pregled proračuna 
+Gruba procjena budžeta, uključujući softver, hardver i troškove rada.
+-u fazi istrazivanja I razrade 
+
 ## Analiza rizika 
+| Rizik                                      | Vjerojatnost | Utjecaj | Mjere ublažavanja |
+|--------------------------------------------|-------------|---------|--------------------|
+| Kašnjenje u razvoju                        | Srednja     | Visok   | Redoviti sastanci, praćenje gantograma. |
+| Tehnički problemi                          | Visoka      | Srednji | Dokumentacija i planiranje alternativnih rješenja. |
+| Nedostatak resursa                         | Niska       | Visok   | Osiguranje potrebnih alata i materijala unaprijed. |
+| Problemi s RayTracing implementacijom      | Srednja     | Visok   | Korištenje postojećih algoritama i konzultacija s ekspertima. |
+| Optimizacija performansi                   | Srednja     | Srednji | Testiranje igre na različitim konfiguracijama i optimizacija koda. |
+| Nedostatak interesa publike                | Srednja     | Srednji | Fokus na marketinške kampanje i aktivnu komunikaciju s gaming zajednicom. |
+| Član tima ne radi ili odustane             | Srednja     | Visok   | Raspodjela zadataka među ostalim članovima tima, osiguravanje fleksibilnosti u timu. |
+<br> 
 
 # Marketing i monetizacija 
 ## Marketinška strategija 
