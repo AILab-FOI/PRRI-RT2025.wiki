@@ -66,7 +66,7 @@ Glavni cilj: Razviti igru prema zadanim specifikacijama u roku od 10 tjedana. <b
 • Dokumentirati razvoj u GitHub repozitoriju. <br>
 • Izraditi završnu prezentaciju projekta. <br>
 
-
+![Gatogram projekta](https://github.com/AILab-FOI/PRRI-RT2025/blob/main/resources/Online%20Gantt%2020250403.png) <br>
 
 
 
