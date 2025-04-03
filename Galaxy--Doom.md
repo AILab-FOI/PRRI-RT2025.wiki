@@ -80,6 +80,7 @@ Glavni cilj: Razviti igru prema zadanim specifikacijama u roku od 10 tjedana. <b
 | 9-12                       | Dokumentacija i priprema za objavu   | Dovršavanje GitHub repozitorija, itch.io stranice i tehničke dokumentacije. |
 | 12                         | Prezentacija projekta                | Predstavljanje igre i rezultata rada. |
 <br> 
+
 ## 7.2 Pregled proračuna 
 Gruba procjena budžeta, uključujući softver, hardver i troškove rada.
 -u fazi istrazivanja I razrade <br>
