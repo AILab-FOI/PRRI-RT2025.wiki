@@ -151,8 +151,67 @@ Korisničko iskustvo (UX):
 
 # 4. Vizuali 
 ## 4.1 Vizualni stil 
+Igra koristi retro-futuristički vizualni stil inspiriran klasičnim FPS igrama poput Doom (1993) i Wolfenstein 3D, ali s modernim RayTracing efektima koji donose dinamično osvjetljenje i refleksije. Stil oblikovanja prati estetiku "space age" dizajna – sjajne metalne površine, zaobljeni rubovi, neon-svjetla i visoki kontrasti između hladnih i toplih tonova.
+
+Inspiracija:
+* The Hitchhiker’s Guide to the Galaxy – humoristični i apsurdni SF elementi.
+* Doom (1993) – pikselizirana grafika, jednostavni modeli likova, mračne atmosfere.
+* Blade Runner (1982) & 2001: A Space Odyssey (1968) – snažan naglasak na neon-rasvjetu i reflektivne površine.
+* RayTracing efekti – realistični odsjaji na metalnim površinama, dinamična sjena koja se prilagođava izvorima svjetla, svemirski odsjaji.
+
 ## 4.2 Dizajn likova 
+**Arthur Dent (Protagonist)**
+* Oprema: Tipični svemirski skafander, ali s kućnim ogrtačem i papučama – vizualni humoristični detalj koji aludira na njegovu zbunjenost.
+* Animacije: Trčanje izgleda nespretno, dok mu oružje lagano poskakuje u ruci.
+* Inspiracija: Klasični anti-junaci, kombinacija nespretnog izgleda i ozbiljnih situacija.
+
+**Marvin (Depresivni robot)**
+* Izgled: Sjajna metalna glava s velikim digitalnim očima koje uvijek izražavaju tugu. Tijelo je humanoidno, ali pomalo nespretno, kao da je stalno spreman pasti.
+* Animacije: Kreće se sporo, povremeno spušta ramena u znak umora.
+* Inspiracija: Kombinacija robota C-3PO i Wall-E-ja, ali s mračnim smislom za humor.
+
+**Vogon (Glavni antagonist)**
+* Izgled: Velika, nezgrapna humanoidna figura s masivnim tijelom i sitnim, gotovo beskorisnim rukama. Ima zelenkastu kožu, ružne naborane usne i uvijek nosi birokratski kostim.
+* Animacije: Sporo se kreće, ali izvodi snažne napade (udarci, gravitacijski valovi).
+* Inspiracija: Klasični Vogoni iz knjige, ali s dodatnim mehaničkim implantatima koji povećavaju njegovu moć.
+
+**Neprijatelji**
+* Mutirani štakori – Dvonožni stvorovi s velikim crvenim očima, repovima koji se koriste kao bičevi.
+* Klonirani članovi posade – Izgledaju kao normalni ljudi, ali se ponašaju kao zombiji s beživotnim pogledima.
+* Droidi računovođe – Metalni humanoidni roboti s elektroničkim kalkulatorima umjesto glava, bacaju papire koji eksplodiraju.
+* Mutirani jazavci – Kuglasti stvorovi s kemijskim napadima.
+* Fanatični toasteri – Mali, skakutavi roboti koji izbacuju užarene tostove kao projektile.
+
+
 ## 4.3 Dizajn okruženja 
+Svemirski brod Beskonačna Beznađe podijeljen je na nekoliko različitih sektora, od kojih svaki ima jedinstveni vizualni identitet.
+
+**1. Hodnici broda (Level 1)**
+* Tamni metalni paneli s povremenim crvenim alarmnim svjetlima.
+* RayTracing efekti stvaraju duge, jezive sjene.
+* Zidovi su puni djelomično nečitljivih birokratskih dokumenata zalijepljenih trakom.
+
+**2. Tehnički odjel (Level 2)**
+* Sterilno, hladno-plavo osvjetljenje s reflektirajućim metalnim podovima.
+* Oprema i kablovi vise sa zidova, povremeno iskriče.
+* Monitori stalno prikazuju besmislene birokratske upute.
+
+**3. Eksperimentalni laboratoriji (Level 3)**
+* Zidovi od prozirnih materijala, unutar kojih su nepoznati entiteti u staklenim komorama.
+* Osvjetljenje je žuto i povremeno treperi, kao da sustav gubi struju.
+* Podovi su ispunjeni tragovima nepoznatih bića.
+
+**4. Medicinski sektor (Level 4)**
+* Zidovi su čisto bijeli, s povremenim crvenim mrljama koje sugeriraju nesreće.
+* Holografske projekcije pacijenata povremeno iskaču iz zidova i "pokušavaju razgovarati".
+* Glavni problem su paraziti koji iskaču iz ventilacija.
+
+**5. Zapovjedni most (Level 5 – Boss fight)**
+* Masivni panoramski prozori s pogledom na svemir, ali zvijezde povremeno nestaju zbog kvarova u sustavu.
+* Dominiraju zeleno-žuti tonovi, boje koje se povezuju s Vogonima.
+* U centru prostorije nalazi se ogroman ekran na kojem Vogon čita svoju poeziju kao napad na igrača.
+
+
 
 # 5. Zvuk i glazba 
 ## 5.1 Zvučni efekti 
