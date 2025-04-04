@@ -145,7 +145,7 @@ Korisničko iskustvo (UX):
 * Komuniciranje trajanja i efekata power-upova.
 
 # 3. Priča i okruženje 
-## 3.1 Naratva 
+## 3.1 Narativ 
 ## 3.2 Postavke svijeta 
 ## 3.3 Likovi 
 
