@@ -146,8 +146,71 @@ Korisničko iskustvo (UX):
 
 # 3. Priča i okruženje 
 ## 3.1 Narativ 
+Narativ za početak:
+Arthur Dent se budi na hladnom metalnom podu svemirskog broda. Vid mu je mutan a glava mu pulsira. Ne sjeća se ničeg te jedina stvar o kojoj može razmišljati je koliko mu se pije čaj. 
+Iznad njega stoji Marvin, depresivan robot, gledajući ga sa svojim zelenim očima punim besmisla. 
+
+„Ah…., bok.“ Promrmlja Marvin. „Čestitam, posljednji sin član posade ovog svemirskog broda, u napadu protiv Vogona su svi zatočeni osim tebe, nažalost.“ Arthur se trgne i samo ga zbunjeno pogleda. 
+
+Arthur:„Molim? Što? Gdje… Što se događa?
+
+Marvin: „Ono što se događa je tvoj najgori dan dosad. A vjeruj mi, bit će ih još gorih. Mutanti i klonovi su preuzeli brod. Da bi spasio posadu, moraš se probiti do mosta broda.“ Marvin uzdahne. „Ali iskreno, nemam pojma zašto bi se uopće trudio. Vjerojatno ćeš umrijeti u prvih pet minuta. Ili još gore – preživjeti.“
+
+Arthur uzdahne i protrlja lice rukama. „Joj, muko moja, a baš mi se pije čaj.“
+
+Marvin uzdahne još jednom, kao da mu je fizički bolno odgovarati.
+Marvin kimne. „Da, da, razumijem. Pijenje čaja je važno. No, nažalost, brod je u kaosu, posada je nestala, a ti ćeš se vjerojatno suočiti s krajem svog bijednog postojanja. Ali, hej, možda negdje usput nađeš malo čaja. Ako ne umreš prije toga.“
+
+Arthur: „Pa hvala ti, Marvine. Puna si podrška.“
+
+„Podrška?“ Marvinove oči bljesnu slabim plavim svjetlom. „Oh, vjeruj mi, kad bih imao programsku opciju da te utješim, sada bih je koristio. Ali s obzirom na tvoje trenutno stanje, izračunao sam da su tvoje šanse za uspjeh 0,0037%. Dakle… sretno, pretpostavljam.“
+Arthur uzdahne duboko i ode prema oružju koje se nalazi na stolu. Dok Marvin tiho mrmlja: „Oh, kako se veselim gledati kako propadaš…“
+
+
+Narativ za kraj: 
+Brod je tih i ekrani trepere. Arthur stoji na mostu broda, iscrpljen i pun prašine i osušene krvi, dok kraj njega stoji Marvin gledajući ga pogledom čiste ravnodušnosti.
+
+Pa, čestitam.“ promrmlja Marvin. „Obranio si brod, oslobodio posadu i spriječio totalnu katastrofu. Uspjeh je, naravno, potpuno besmislen jer će nas svemir kad-tad sve progutati u crnu rupu, ali eto… barem možeš uživati u svom trenutku.“
+
+Arthur uzdahne, previše umoran da bi se sada svađao s robotom. Oči mu kliznu prema ekranu na kojem titra poruka: „IDENTIFIKACIJA POTVRĐENA: VI STE SLUŽBENI KAPETAN SVEMIRSKOG BRODA BESMISLENO BEZNAĐE.“
+
+Arthur se ukoči. „Kapetan? Ja? To nije moguće.“
+
+Marvin se napokon uspravi i slegne metalnim ramenima. „Oh, ali jest. Ti si kapetan. Oduvijek si bio. Samo… nisi znao.“
+
+Arthur polako okrene glavu prema njemu. „Molim? Kako to misliš?“
+
+Marvin: „Tako kako sam i rekao, bio si kapetan svojeg broda od početka i borio si se protiv Vogona da bi spriječio izradu Hyper Bypassa“
+
+Arthur trepne. „Što?! Čekaj, ti si od početka znao?!“
+
+Marvin kimne. „Naravno. Moji sustavi su odmah prepoznali tvoju identifikaciju. Ali, iskreno… pomisao da ti odmah kažem činila mi se toliko mučnom da jednostavno nisam mogao“
+
+Arthur otvori usta, zatim ih zatvori, a onda samo stisne šake. „Znači, sve ovo vrijeme… Mogao si mi reći da sam kapetan? Onda bih imao pristup komandama! Mogli smo riješiti stvari puno brže! I… i…“
+
+U tom trenutku, iz dubina broda polako se pojavljuje njegova posada, iscrpljena i zbunjena, ali živa. Jedan od časnika pogleda Arthura s očekivanjem u očima. „Kapetane… što sada?“
+
+Arthur pogleda prema njima. Duboko udahne, razmisli na trenutak i slegne ramenima. „Mislim da nam je prva naredba… pronaći čaj.“
+Marvin uzdahne. „Oh, divno. Još jedna avantura osuđena na propast.“
+
 ## 3.2 Postavke svijeta 
+Svijet igre je svemirski brod "Beskonačna Beznađe", koji je u kaotičnom stanju nakon napada Vogona. Igrač prolazi kroz niz povezanih prostorija-labirinta, gdje svaki nivo ima drugačiju atmosferu i boju osvjetljenja:
+* 	Level 1 (crvena svjetla): Mračni, klaustrofobični hodnici. Neprijatelji: mutirani štakori (hodaju na dvije noge, koriste rep kao bič), klonirani bivši članovi posade (naoružani puškama).
+* 	Level 2 (plava svjetla): Hladni, sterilni dijelovi broda. Neprijatelji: droidi računovođe (bacaju papire kao oružje), mutirani jazavci (kugle smrada koje rastu kako se približavaju igraču).
+* 	Level 3 (žuta svjetla): Eksperimentalni laboratoriji broda. Neprijatelji: umorni madraci (skaču na igrača), fanatični toasteri (ispaljuju tosteve).
+* 	Level 4 (bijela svjetla): Medicinski odjel. Neprijatelji: paraziti (pokušavaju zaraziti igrača).
+* 	Level 5 (zeleno-žuta svjetla): Zapovjedni most broda, mjesto konačne bitke. Neprijatelj: Vogon (glavni boss).
+
 ## 3.3 Likovi 
+Arthur Dent (glavni lik igre) – Nesretni, zbunjeni protagonist, koji samo želi popiti čaj, ali umjesto toga mora spašavati svemirski brod.
+
+Marvin (NPC asistent) – Depresivni, sarkastični robot, koji istovremeno pomaže i obeshrabruje igrača.
+
+Vogon – Glavni antagonist, okrutan birokrat koji želi uništiti brod radi postavljanja svemirskog hyper-bypassa.
+
+Neprijatelji – Mutirani štakori, klonovi bivše posade, droidi računovođe, mutirani jazavci, madraci, toasteri, paraziti.
+
+
 
 # 4. Vizuali 
 ## 4.1 Vizualni stil 
