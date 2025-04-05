@@ -290,7 +290,7 @@ S obzirom na to da se igra temelji na klasičnim FPS naslovima iz ranih 1990-ih,
 * Podrška za različite arhitekture: x86_64, ARM64
 * Distribucija igre: Izvršna datoteka (EXE, AppImage) i Python skripta
 
-## 6.3 Sustavski zahtjevi
+## 6.3 Sistemski zahtjevi
 | Komponenta  | Minimalni zahtjevi | Preporučeni zahtjevi |
 | ----------- | ------------------ | -------------------- |
 | CPU  | Pentium II 233 MHz  | Pentium III 500 MHz|
