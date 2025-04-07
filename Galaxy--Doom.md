@@ -278,7 +278,7 @@ Svemirski brod Beskonačna Beznađe podijeljen je na nekoliko različitih sektor
 
 # 5. Zvuk i glazba 
 ## 5.1 Zvučni efekti 
-## 5.2 Glazab 
+## 5.2 Glazba
 
 # 6. Tehnički opis 
 ## 6.1 Stroj igre
