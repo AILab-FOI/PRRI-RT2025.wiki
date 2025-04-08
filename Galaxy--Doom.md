@@ -405,8 +405,24 @@ Gruba procjena budžeta, uključujući softver, hardver i troškove rada.
 <br> 
 
 # 8. Marketing i monetizacija 
-## 8.1 Marketinška strategija 
+Uspjeh videoigre ovisit će o dobro osmišljenoj marketinškoj strategiji i učinkovitoj monetizaciji. Kroz ciljani marketing igra će doprijeti do prave publike, dok će fleksibilan model monetizacije omogućiti igračima da podrže daljnji razvoj i poboljšanje videoigre.
+## 8.1 Marketinška strategija
+Za promociju igre planira se korištenje više kanala kako bi se privukla pažnja indie gaming zajednice i šire publike. Ključni elementi marketinške strategije uključuju:
+
+* Objavljivanje demo verzije na itch.io – omogućavanje igračima da isprobaju igru prije konačnog izlaska, čime se stvara interes i potencijalna baza fanova
+
+* Promocija kroz indie gaming zajednice i Reddit forume – aktivno sudjelovanje u indie gaming zajednicama, dijeljenje napretka razvoja te interakcija s potencijalnim igračima
+
+* Video prikazi razvoja na YouTube/TikTok platformama – redovito objavljivanje sadržaja koji prikazuje napredak u razvoju te gameplay isječke
+
 ## 8.2 Strategija monetizacije 
+Kako bi se osigurao prihod i podržao daljnji razvoj igre, primijenit će se fleksibilan model monetizacije:
+
+* Besplatna verzija s opcijom donacija – igra će biti dostupna besplatno, ali uz mogućnost dobrovoljnih donacija putem platformi kao što su itch.io i Patreon.
+
+* Moguće buduće DLC nadogradnje – ako igra stekne popularnost, planirat će se dodatni sadržaji poput novih nivoa, oružja ili modova igranja kao opcionalni DLC-ovi.
+
+Ovakav pristup omogućuje da igra privuče široku publiku, dok istovremeno ostavlja mogućnost dodatnog financiranja kroz podršku zajednice i potencijalne nadogradnje bez tjeranja igrača da troši novce ako ne želi.
 
 # 9. Dodaci 
 •	Reference: Inspiracija iz Doom (1993), Quake i The Hitchhiker’s Guide to the Galaxy. <br>
