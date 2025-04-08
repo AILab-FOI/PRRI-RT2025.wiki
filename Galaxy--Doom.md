@@ -281,26 +281,26 @@ Zvuk i glazba u igri imaju ključnu ulogu u stvaranju atmosfere i uranjanju igra
 ## 5.1 Zvučni efekti 
 Zvučni efekti u igri naglašavaju intenzitet borbe i interakciju s okruženjem. Poseban naglasak stavljen je na zvukove oružja, ambijentalne šumove, zvukove interakcije te neprijatelja. Ključni elementi zvučnih efekata uključuju:
 
-•  Zvukovi oružja – svako oružje ima svoj jedinstveni zvuk, uključujući pucanj te ponovno punjenje 
+* Zvukovi oružja – svako oružje ima svoj jedinstveni zvuk, uključujući pucanj te ponovno punjenje 
 
-•  Ambijentalni zvukovi svemira – tihi odjeci, elektromagnetski valovi i drugi zvukovi koji dodatno stvaraju osjećaj izolacije u svemiru
+* Ambijentalni zvukovi svemira – tihi odjeci, elektromagnetski valovi i drugi zvukovi koji dodatno stvaraju osjećaj izolacije u svemiru
 
-•  Interakcija s neprijateljima – zvukovi koje proizvode neprijatelji, uključujući režanje i viku
+* Interakcija s neprijateljima – zvukovi koje proizvode neprijatelji, uključujući režanje i viku
 
-•  Podizanje i mijenjanje oružja – zvučni signal koji naglašava značajnu promjenu u arsenalu igrača.
+* Podizanje i mijenjanje oružja – zvučni signal koji naglašava značajnu promjenu u arsenalu igrača.
 
 Ovi zvukovi su dizajnirani tako da budu što realističniji, ali i da odgovaraju futurističkoj estetici te doživljaju igre.
 
 ## 5.2 Glazba
 Glazba u igri inspirirana je synthwave žanrom, kombinirajući atmosferične elektronske tonove s brzim i intenzivnim ritmovima. Cilj glazbene podloge je dodatno pojačati osjećaj napetosti i dinamike tijekom igranja. Ključne karakteristike ove vrste glazbe su:
 
-•  Elektronski sintisajzeri – stvaraju osjećaj retro-futurizma uz moderan pristup produkciji
+* Elektronski sintisajzeri – stvaraju osjećaj retro-futurizma uz moderan pristup produkciji
 
-•  Pulsirajući ritmovi – naglašavaju akcijske sekvence i borbe
+* Pulsirajući ritmovi – naglašavaju akcijske sekvence i borbe
 
-•  Atmosferični tonovi – dodaju misterioznost i dubinu okruženju
+* Atmosferični tonovi – dodaju misterioznost i dubinu okruženju
 
-•  Dinamična promjena glazbe – glazba se prilagođava situaciji u igri, odnosno razinama, od mirnijih dionica na početnim razinama do ubrzanih ritmova tijekom kasnijih razina.
+* Dinamična promjena glazbe – glazba se prilagođava situaciji u igri, odnosno razinama, od mirnijih dionica na početnim razinama do ubrzanih ritmova tijekom kasnijih razina.
 
 Synthwave glazba doprinosi imerzivnom doživljaju i usklađena je s vizualnim i tematskim smjerom igre. Cilj je stvoriti prepoznatljivu zvučnu pozadinu koja će igračima ostati u pamćenju te ih dodatno motivirati na igranje.
 
