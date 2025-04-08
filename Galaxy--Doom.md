@@ -277,8 +277,32 @@ Svemirski brod Beskonačna Beznađe podijeljen je na nekoliko različitih sektor
 
 
 # 5. Zvuk i glazba 
+Zvuk i glazba u igri imaju ključnu ulogu u stvaranju atmosfere i uranjanju igrača u futuristički svijet. Oni ne samo da poboljšavaju vizualno iskustvo već i oblikuju dojam o okolini, akciji i dinamici igre. Zvukovi oružja i ambijentalni efekti osiguravaju uzbudljivo i imerzivno iskustvo dok glazba dodatno pojačava atmosferu, te prati tempo igre i prilagođava se njenim razinama. Korištenjem pažljivo dizajniranih zvučnih efekata i glazbene podloge koja odgovara intenzitetu i tempu igre, osigurava se da svaki trenutak igranja bude maksimalno uzbudljiv i emotivno dojmljiv.
 ## 5.1 Zvučni efekti 
+Zvučni efekti u igri naglašavaju intenzitet borbe i interakciju s okruženjem. Poseban naglasak stavljen je na zvukove oružja, ambijentalne šumove, zvukove interakcije te neprijatelja. Ključni elementi zvučnih efekata uključuju:
+
+•  Zvukovi oružja – svako oružje ima svoj jedinstveni zvuk, uključujući pucanj te ponovno punjenje 
+
+•  Ambijentalni zvukovi svemira – tihi odjeci, elektromagnetski valovi i drugi zvukovi koji dodatno stvaraju osjećaj izolacije u svemiru
+
+•  Interakcija s neprijateljima – zvukovi koje proizvode neprijatelji, uključujući režanje i viku
+
+•  Podizanje i mijenjanje oružja – zvučni signal koji naglašava značajnu promjenu u arsenalu igrača.
+
+Ovi zvukovi su dizajnirani tako da budu što realističniji, ali i da odgovaraju futurističkoj estetici te doživljaju igre.
+
 ## 5.2 Glazba
+Glazba u igri inspirirana je synthwave žanrom, kombinirajući atmosferične elektronske tonove s brzim i intenzivnim ritmovima. Cilj glazbene podloge je dodatno pojačati osjećaj napetosti i dinamike tijekom igranja. Ključne karakteristike ove vrste glazbe su:
+
+•  Elektronski sintisajzeri – stvaraju osjećaj retro-futurizma uz moderan pristup produkciji
+
+•  Pulsirajući ritmovi – naglašavaju akcijske sekvence i borbe
+
+•  Atmosferični tonovi – dodaju misterioznost i dubinu okruženju
+
+•  Dinamična promjena glazbe – glazba se prilagođava situaciji u igri, odnosno razinama, od mirnijih dionica na početnim razinama do ubrzanih ritmova tijekom kasnijih razina.
+
+Synthwave glazba doprinosi imerzivnom doživljaju i usklađena je s vizualnim i tematskim smjerom igre. Cilj je stvoriti prepoznatljivu zvučnu pozadinu koja će igračima ostati u pamćenju te ih dodatno motivirati na igranje.
 
 # 6. Tehnički opis 
 ## 6.1 Stroj igre
