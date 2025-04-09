@@ -41,6 +41,7 @@ Pogled igrača kontrolira se pomicanjem miša. Horizontalno pomicanje miša mije
 Igrač puca iz trenutno opremljenog oružja pritiskom na lijevu tipku miša.
 Smjer pucnja određen je trenutnom orijentacijom kamere (pogleda igrača).
 Različita oružja imat će različite karakteristike (brzina paljbe, oštećenje, tip projektila, potrošnja streljiva, animacije prvog lica, "space age" dizajn). Dodatna oružja bi mogla uključivati sačmaricu, snajper, lanser projektila i druga tematski prikladna oružja.
+Igrač će također u svakom trenutku zati koliki broj neprijatelja se nalazi na razini, u donjem desnom kutu će mu biti prikazan brojač neprijatelja koji će se smanjivati svaki puta kada je neprijatelj poražen. 
 
 4. Izmicanje (Dash):
 Pritiskom na tipku Space igrač izvodi brzi kratki trzaj (dash) u smjeru u kojem se trenutno kreće.
