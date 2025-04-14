@@ -429,7 +429,8 @@ Ovakav pristup omogućuje da igra privuče široku publiku, dok istovremeno osta
 •	Reference: Inspiracija iz Doom (1993), Quake i The Hitchhiker’s Guide to the Galaxy. <br>
 •	Izvori i licence:
 •	PyGame (open-source)<br>
-•	Besplatni zvučni i vizualni resursi iz Creative Commons baze.<br>
+•	Vizualni resursi iz Creative Commons baze.<br>
+•	Besplatni zvučni resursi pod Creative Commons Zero licencom.<br>
 •	Rječnik: FPS – First Person Shooter, RayTracing – Algoritam za simulaciju svjetlosnih efekata.<br>
 •	Dnevnik promjena: Verzija 1.0 – Početna verzija GDD dokumenta.<br>
 
