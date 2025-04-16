@@ -74,11 +74,11 @@ Igra se odvija kroz pet glavnih nivoa smještenih unutar svemirskog broda.
  Neprijatelji: Umorni madraci i fanatični toasteri. 
  Cilj: Doći do mosta broda.
 
-* Level 4: Labirint s bijelim svjetlima.
+* Level 3 (ekstenzija): Labirint s bijelim svjetlima.
   Neprijatelji: Veliki paraziti. 
  Cilj: Doći do mosta broda.
 
-* Level 5: Područje koje vodi do komandnog mosta s zeleno-žutim svjetlima. 
+* Level 4: Područje koje vodi do komandnog mosta s zeleno-žutim svjetlima. 
  Neprijatelj: Vogon (Big Boss). 
  Cilj: Poraziti Vogona.
 
@@ -199,8 +199,8 @@ Svijet igre je svemirski brod "Beskonačna Beznađe", koji je u kaotičnom stanj
 * 	Level 1 (crvena svjetla): Mračni, klaustrofobični hodnici. Neprijatelji: mutirani štakori (crvene boje, spremni da ugrizu), klonirani bivši članovi posade (naoružani puškama).
 * 	Level 2 (plava svjetla): Hladni, sterilni dijelovi broda. Neprijatelji: droidi računovođe (bacaju papire kao oružje), mutirani jazavci (kugle smrada koje rastu kako se približavaju igraču).
 * 	Level 3 (žuta svjetla): Eksperimentalni laboratoriji broda. Neprijatelji: umorni madraci (skaču na igrača), fanatični toasteri (ispaljuju tosteve).
-* 	Level 4 (bijela svjetla): Medicinski odjel. Neprijatelji: paraziti (pokušavaju zaraziti igrača).
-* 	Level 5 (zeleno-žuta svjetla): Zapovjedni most broda, mjesto konačne bitke. Neprijatelj: Vogon (glavni boss).
+* 	Level 3 (ekstenzija) (bijela svjetla): Medicinski odjel. Neprijatelji: paraziti (pokušavaju zaraziti igrača).
+* 	Level 4 (zeleno-žuta svjetla): Zapovjedni most broda, mjesto konačne bitke. Neprijatelj: Vogon (glavni boss).
 
 ## 3.3 Likovi 
 Arthur Dent (glavni lik igre) – Nesretni, zbunjeni protagonist, koji samo želi popiti čaj, ali umjesto toga mora spašavati svemirski brod.
