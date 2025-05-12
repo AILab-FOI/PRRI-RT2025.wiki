@@ -1,19 +1,19 @@
 # Sažetak 
-Ovaj dokument predstavlja Game Design Document (GDD) za Galaxy’s Doom, retro-futurističku FPS igru s implementiranim RayTracing algoritmom za realistične svjetlosne efekte. Igra je inspirirana klasičnim naslovima poput Doom (1993) i tematikom iz knjige The Hitchhiker’s Guide to the Galaxy, kombinirajući humor, znanstvenu fantastiku i dinamičnu akciju.
-U igri preuzimate ulogu Arthura Denta, nespretnog putnika kroz svemir koji se suočava s birokratskim tiranima, Vogonima, i njihovim bizarnim podanicima na brodu Beskonačna Beznađe. Igra koristi prikaz iz prvog lica, različite vrste oružja i neprijatelja te interaktivne elemente i zagonetke povezane s tematikom igre. Razvijena u Pythonu s Pygame okvirom, igra donosi spoj klasične pikselizirane estetike i modernih svjetlosnih efekata.
+Ovaj dokument predstavlja Game Design Document (GDD) za Galaxy’s Doom, retro-futurističku FPS igru s implementiranim RayTracing algoritmom za realistične svjetlosne efekte. Igra je inspirirana klasičnim naslovima poput Doom (1993. godina) i tematikom iz knjige The Hitchhiker’s Guide to the Galaxy, kombinirajući humor, znanstvenu fantastiku i dinamičnu akciju.
+U igri preuzimate ulogu Arthura Denta, nespretnog putnika kroz svemir koji se suočava s birokratskim tiranima, Vogonima, i njihovim bizarnim podanicima na brodu Beskonačna Beznađe. Igra koristi prikaz iz prvog lica, različite vrste oružja i neprijatelja te interaktivne elemente i zagonetke povezane s tematikom igre. Razvijena u Pythonu s Pygame okvirom, igra donosi spoj moderne realistične 3D estetike i modernih svjetlosnih efekata.
 GDD dokument detaljno razrađuje mehanike igre, vizualni i zvučni dizajn, tehničke specifikacije, kao i plan razvoja i strategiju monetizacije. Cilj igre je ponuditi dinamičan FPS gameplay uz naglašeni humor i apsurd, ostajući vjeran izvornom materijalu.
 
 **Ključne riječi:** FPS; RayTracing; Python; Pygame; space age; znanstvena fantastika; The Hitchhiker’s Guide to the Galaxy; retro-futurizam; birokracija; humor. 
 
 # 1.Uvod 
 ## 1.1 Koncept igre 
-**Galaxy’s Doom** je **retro-futuristička FPS igra** s implementacijom **RayTracing tehnologije** , razvijena u **Pythonu i Pygameu**. Inspirirana je klasičnim pucačinama iz 90-ih poput **Dooma (1993)** , ali s dodatkom znanstveno-fantastične satire iz **The Hitchhiker’s Guide to the Galaxy.**
+**Galaxy’s Doom** je **retro-futuristička FPS igra** s implementacijom **RayTracing tehnologije** , razvijena u **Pythonu i Pygameu**. Inspirirana je klasičnim pucačinama iz 90-ih poput **Dooma (1993. godina)** , ali s dodatkom znanstveno-fantastične satire iz **The Hitchhiker’s Guide to the Galaxy.**
 
 Igra prati **Arthura Denta**, nesretnog putnika kroz svemir, koji se nađe zarobljen na brodu **Beskonačna Beznađe** , gdje se mora boriti protiv **Vogona** , birokratskih tirana, i njihovih apsurdnih stvorenja. Kroz niz akcijskih razina, igrači će koristiti **različita oružja** , rješavati **zagonetke inspirirane administrativnim procedurama** i istraživati svijet u prvom licu, dok uživaju u **apsurdnom humoru** i kaotičnoj atmosferi.
 
 ## 1.2 Jedinstvenost 
 Ono što Galaxy’s Doom čini posebnom je **kombinacija klasične FPS mehanike, RayTracing osvjetljenja i humoristične SF priče.** <br>
-•	**RayTracing u retro stilu** – Iako igra koristi pikseliziranu estetiku, osvjetljenje je napredno i realističko, donoseći novi vizualni doživljaj u klasični FPS format.<br>
+•	**RayTracing u retro stilu** – Igra koristi realističnu 3D estetiku, osvjetljenje je napredno i realističko, donoseći novi vizualni doživljaj u klasični FPS format.<br>
 •	**Apsurdni humor** – Inspiriran djelima Douglasa Adamsa, igra nudi satiričan pogled na birokraciju, s neprijateljima poput droida računovođa i Vogonskih administrativnih zapisa koji eksplodiraju u lice.<br>
 •	**Interaktivne zagonetke** – Osim borbe, igrači će se morati snalaziti kroz administrativne prepreke, poput popunjavanja formulara za otvaranje vrata ili borbe s AI recepcionerima.<br>
 •	**Stilizirana space-age estetika** – Vizuali kombiniraju neonske boje, reflektivne metalne površine i retro futurizam kako bi stvorili jedinstvenu atmosferu.<br>
@@ -53,14 +53,14 @@ Igrač interagira s označenim elementima gledanjem u njih i pritiskom na tipku 
 ## 2.2 Progresija igre 
 Kako se napreduje kroz igru (nivoi, priča, itd.).
 
-Uvodni Nivo (Trippy Start):
+### Uvodni Nivo (Trippy Start):
 
 Prvi nivo igre počinje s dezorijentirajućim vizualnim efektima, uključujući nagle promjene FOV-a i izobličenja okoline.
 Kontrole kretanja i/ili nišanjenja mogu biti privremeno invertirane.
 Cilj ovog kratkog uvoda je uvesti igrača u situaciju buđenja na brodu i primanje prvih uputa. Vizualni efekti i kontrole se normaliziraju na drugom nivou.
 
-Nivoi (Levels):
-Igra se odvija kroz pet glavnih nivoa smještenih unutar svemirskog broda.
+### Nivoi (Levels):
+Igra se odvija kroz četiri glavna nivoa smještena unutar svemirskog broda.
 
 * Level 1: Labirint s crvenim svjetlima. 
  Neprijatelji: Mutirani štakori i klonovi posade. 
@@ -83,20 +83,20 @@ Igra se odvija kroz pet glavnih nivoa smještenih unutar svemirskog broda.
  Cilj: Poraziti Vogona.
 
 Priča (Story):
-Priča se odvija kroz dijaloge s Marvinom (robotskim glasom iz zvučnika) koji vodi Arthura kroz brod i daje mu upute.
+Priča se odvija kroz dijaloge s Marvinom (prijateljskim robotom) koji vodi Arthura kroz brod i daje mu upute.
 Napredak kroz nivoe prati narativ o spašavanju broda i oslobađanju posade od Vogona i preuzimatelja.
 Na kraju igre, nakon poraza Vogona, Arthur je proglašen kapetanom broda, što ga iznenađuje, a završava s njegovom karakterističnom željom za čajem.
 
 Mini-Boss: Moguće je uvesti mini-boss borbe prije susreta s glavnim bossom na kraju svakog seta nivoa (odluka ovisi o dizajnu svakog nivoa).
 
-Puzzle: Na nivoima će biti implementirane zagonetke koje je potrebno riješiti za napredak, često povezane s "space age" tehnologijom broda. Jedna od tih zagonetki bit će potrebna za otvaranje vrata na nekom od nivoa.
+Puzzle: Na nivoima će biti implementirane zagonetke koje je potrebno riješiti za napredak, često povezane sa "space age" tehnologijom broda. Jedna od tih zagonetki bit će potrebna za otvaranje vrata na nekom od nivoa.
 Otključavanje nove puške: Nova oružja bit će dostupna igraču kroz istraživanje nivoa, kao nagrade za rješavanje zagonetki ili nakon poraza određenih neprijatelja
 
 ## 2.3 Izazovi i nagrade
 Vrste izazova i nagrada za igrača. 
 
 Izazovi:
-* Borba protiv raznovrsnih neprijatelja: Suočavanje s mutiranim štakorima, klonovima posade, droidima računovođama, mutiranim jazavcima (s kuglom smrada), umornim madracima, fanatičnim tosterima i velikim parazitima, svaki sa svojim jedinstvenim napadima i ponašanjem.
+* Borba protiv raznovrsnih neprijatelja: Suočavanje s mutiranim štakorima, klonovima posade, droidima računovođama, mutiranim jazavcima, umornim madracima, fanatičnim tosterima i velikim parazitima, svaki sa svojim jedinstvenim napadima i ponašanjem.
 
 * Rješavanje zagonetki: Korištenje logike i interakcija s okolinom za prevladavanje prepreka i otvaranje prolaza.
 
@@ -197,9 +197,9 @@ Marvin uzdahne. „Oh, divno. Još jedna avantura osuđena na propast.“
 ## 3.2 Postavke svijeta 
 Svijet igre je svemirski brod "Beskonačna Beznađe", koji je u kaotičnom stanju nakon napada Vogona. Igrač prolazi kroz niz povezanih prostorija-labirinta, gdje svaki nivo ima drugačiju atmosferu i boju osvjetljenja:
 * 	Level 1 (crvena svjetla): Mračni, klaustrofobični hodnici. Neprijatelji: mutirani štakori (crvene boje, spremni da ugrizu), klonirani bivši članovi posade (naoružani puškama).
-* 	Level 2 (plava svjetla): Hladni, sterilni dijelovi broda. Neprijatelji: droidi računovođe (bacaju papire kao oružje), mutirani jazavci (kugle smrada koje rastu kako se približavaju igraču).
+* 	Level 2 (plava svjetla): Hladni, sterilni dijelovi broda. Neprijatelji: droidi računovođe (bacaju papire kao oružje), mutirani jazavci (napadaju u trku spremni na smrtnosni ugriz).
 * 	Level 3 (žuta svjetla): Eksperimentalni laboratoriji broda. Neprijatelji: umorni madraci (skaču na igrača), fanatični toasteri (ispaljuju tosteve).
-* 	Level 3 (ekstenzija) (bijela svjetla): Medicinski odjel. Neprijatelji: paraziti (pokušavaju zaraziti igrača).
+* 	Level 3 (ekstenzija) (bijela svjetla): Medicinski odjel. Neprijatelji: paraziti (pokušavaju zaraziti igrača svojom otrvnom slinom).
 * 	Level 4 (zeleno-žuta svjetla): Zapovjedni most broda, mjesto konačne bitke. Neprijatelj: Vogon (glavni boss).
 
 ## 3.3 Likovi 
@@ -219,7 +219,7 @@ Igra koristi retro-futuristički vizualni stil inspiriran klasičnim FPS igrama 
 
 Inspiracija:
 * The Hitchhiker’s Guide to the Galaxy – humoristični i apsurdni SF elementi.
-* Doom (1993) – pikselizirana grafika, jednostavni modeli likova, mračne atmosfere.
+* Doom (1993) – jednostavni modeli likova, mračne atmosfere.
 * Blade Runner (1982) & 2001: A Space Odyssey (1968) – snažan naglasak na neon-rasvjetu i reflektivne površine.
 * RayTracing efekti – realistični odsjaji na metalnim površinama, dinamična sjena koja se prilagođava izvorima svjetla, svemirski odsjaji.
 
@@ -230,7 +230,7 @@ Inspiracija:
 * Inspiracija: Klasični anti-junaci, kombinacija nespretnog izgleda i ozbiljnih situacija.
 
 **Marvin (Depresivni robot)**
-* Izgled: Sjajna metalna glava s velikim digitalnim očima koje uvijek izražavaju tugu. Tijelo je humanoidno, ali pomalo nespretno, kao da je stalno spreman pasti.
+* Izgled: Sjajna metalna bijela glava s velikim digitalnim zelenim očima koje uvijek izražavaju tugu. Tijelo je humanoidno, ali pomalo nespretno, kao da je stalno spreman pasti.
 * Animacije: Kreće se sporo, povremeno spušta ramena u znak umora.
 * Inspiracija: Kombinacija robota C-3PO i Wall-E-ja, ali s mračnim smislom za humor.
 
@@ -240,10 +240,10 @@ Inspiracija:
 * Inspiracija: Klasični Vogoni iz knjige, ali s dodatnim mehaničkim implantatima koji povećavaju njegovu moć.
 
 **Neprijatelji**
-* Mutirani štakori – Dvonožni stvorovi s velikim crvenim očima, repovima koji se koriste kao bičevi.
+* Mutirani štakori – Četveronožni stvorovi s velikim crvenim očima, crvenom dlakom, velikim kandžama te zubima spremnima na ugriz .
 * Klonirani članovi posade – Izgledaju kao normalni ljudi, ali se ponašaju kao zombiji s beživotnim pogledima.
 * Droidi računovođe – Metalni humanoidni roboti s elektroničkim kalkulatorima umjesto glava, bacaju papire koji eksplodiraju.
-* Mutirani jazavci – Kuglasti stvorovi s kemijskim napadima.
+* Mutirani jazavci – Četveronožni mutanti jazavaca s plavim opasnim očima i velikim zubima koji sadrže smrtonosan otrov.
 * Fanatični toasteri – Mali, skakutavi roboti koji izbacuju užarene tostove kao projektile.
 
 
@@ -265,12 +265,12 @@ Svemirski brod Beskonačna Beznađe podijeljen je na nekoliko različitih sektor
 * Osvjetljenje je žuto i povremeno treperi, kao da sustav gubi struju.
 * Podovi su ispunjeni tragovima nepoznatih bića.
 
-**4. Medicinski sektor (Level 4)**
+**4. Medicinski sektor (Level 3 - ekstenzija)**
 * Zidovi su čisto bijeli, s povremenim crvenim mrljama koje sugeriraju nesreće.
 * Holografske projekcije pacijenata povremeno iskaču iz zidova i "pokušavaju razgovarati".
 * Glavni problem su paraziti koji iskaču iz ventilacija.
 
-**5. Zapovjedni most (Level 5 – Boss fight)**
+**5. Zapovjedni most (Level 4 – Boss fight)**
 * Masivni panoramski prozori s pogledom na svemir, ali zvijezde povremeno nestaju zbog kvarova u sustavu.
 * Dominiraju zeleno-žuti tonovi, boje koje se povezuju s Vogonima.
 * U centru prostorije nalazi se ogroman ekran na kojem Vogon čita svoju poeziju kao napad na igrača.
