@@ -78,7 +78,7 @@ Igra se odvija kroz četiri glavna nivoa smještena unutar svemirskog broda.
   Neprijatelji: Veliki paraziti. 
  Cilj: Doći do mosta broda.
 
-* Level 4: Područje koje vodi do komandnog mosta s zeleno-žutim svjetlima. 
+* Level 4: Područje koje vodi do komandnog mosta s zelenim svjetlima. 
  Neprijatelj: Vogon (Big Boss). 
  Cilj: Poraziti Vogona.
 
@@ -200,7 +200,7 @@ Svijet igre je svemirski brod "Beskonačna Beznađe", koji je u kaotičnom stanj
 * 	Level 2 (plava svjetla): Hladni, sterilni dijelovi broda. Neprijatelji: droidi računovođe (bacaju papire kao oružje), mutirani jazavci (napadaju u trku spremni na smrtnosni ugriz).
 * 	Level 3 (žuta svjetla): Eksperimentalni laboratoriji broda. Neprijatelji: umorni madraci (skaču na igrača), fanatični toasteri (ispaljuju tosteve).
 * 	Level 3 (ekstenzija) (bijela svjetla): Medicinski odjel. Neprijatelji: paraziti (pokušavaju zaraziti igrača svojom otrvnom slinom).
-* 	Level 4 (zeleno-žuta svjetla): Zapovjedni most broda, mjesto konačne bitke. Neprijatelj: Vogon (glavni boss).
+* 	Level 4 (zelena svjetla): Zapovjedni most broda, mjesto konačne bitke. Neprijatelj: Vogon (glavni boss).
 
 ## 3.3 Likovi 
 Arthur Dent (glavni lik igre) – Nesretni, zbunjeni protagonist, koji samo želi popiti čaj, ali umjesto toga mora spašavati svemirski brod.
@@ -235,8 +235,8 @@ Inspiracija:
 * Inspiracija: Kombinacija robota C-3PO i Wall-E-ja, ali s mračnim smislom za humor.
 
 **Vogon (Glavni antagonist)**
-* Izgled: Velika, nezgrapna humanoidna figura s masivnim tijelom i sitnim, gotovo beskorisnim rukama. Ima zelenkastu kožu, ružne naborane usne i uvijek nosi birokratski kostim.
-* Animacije: Sporo se kreće, ali izvodi snažne napade (udarci, gravitacijski valovi).
+* Izgled: Velika, nezgrapna humanoidna figura s masivnim tijelom. Ima zelenkastu kožu, ružne naborane usne i uvijek nosi birokratski kostim.
+* Animacije: Sporo se kreće, ali izvodi snažne napade (gađanje šurikenima).
 * Inspiracija: Klasični Vogoni iz knjige, ali s dodatnim mehaničkim implantatima koji povećavaju njegovu moć.
 
 **Neprijatelji**
@@ -245,6 +245,7 @@ Inspiracija:
 * Droidi računovođe – Metalni humanoidni roboti s elektroničkim kalkulatorima umjesto glava, bacaju papire koji eksplodiraju.
 * Mutirani jazavci – Četveronožni mutanti jazavaca s plavim opasnim očima i velikim zubima koji sadrže smrtonosan otrov.
 * Fanatični toasteri – Mali, skakutavi roboti koji izbacuju užarene tostove kao projektile.
+* Depresivni madraci - Kolosalna bića od tkanine i tuge bacaju se naprijed poput mrtve težine katapultirane iz sna i drobe sve pred sobom, ostavljajući za sobom trag beznađa i spljoštenih nada.
 
 
 ## 4.3 Dizajn okruženja 
@@ -272,7 +273,7 @@ Svemirski brod Beskonačna Beznađe podijeljen je na nekoliko različitih sektor
 
 **5. Zapovjedni most (Level 4 – Boss fight)**
 * Masivni panoramski prozori s pogledom na svemir, ali zvijezde povremeno nestaju zbog kvarova u sustavu.
-* Dominiraju zeleno-žuti tonovi, boje koje se povezuju s Vogonima.
+* Dominiraju zeleni tonovi, boje koje se povezuju s Vogonima.
 * U centru prostorije nalazi se ogroman ekran na kojem Vogon čita svoju poeziju kao napad na igrača.
 
 
