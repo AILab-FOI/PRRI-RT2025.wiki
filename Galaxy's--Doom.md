@@ -308,13 +308,12 @@ Synthwave glazba doprinosi imerzivnom doživljaju i usklađena je s vizualnim i 
 
 # 6. Tehnički opis 
 ## 6.1 Stroj igre
-Za razvoj igre koristi se Python programski jezik u kombinaciji s PyGame okvirom, koji omogućava jednostavno upravljanje prikazom, unosom korisnika i zvukom. Budući da se igra temelji na RayTracing tehnici renderiranja, za izračune svjetlosnih efekata koriste se NumPy i Pillow (PIL) biblioteke. Moguće je koristiti PyOpenGL kako bi se postigle dodatne optimizacije u prikazu.
-
+Za razvoj igre koristi se Python programski jezik u kombinaciji s PyGame okvirom, koji omogućava jednostavno upravljanje prikazom, unosom korisnika i zvukom. Budući da se igra temelji na RayTracing tehnici renderiranja, za izračune svjetlosnih efekata koriste se NumPy i Pillow (PIL) biblioteke.
 ## 6.2 Platforme 
 S obzirom na to da se igra temelji na klasičnim FPS naslovima iz ranih 1990-ih, te da koristi 2D RayTracing umjesto punog 3D renderiranja, sustavski zahtjevi su optimizirani kako bi omogućili igranje na što širem spektru uređaja.
 * Operacijski sustavi: Windows, Linux, macOS
 * Podrška za različite arhitekture: x86_64, ARM64
-* Distribucija igre: Izvršna datoteka (EXE, AppImage) i Python skripta
+* Distribucija igre: Izvršna datoteka (EXE, AppImage)
 
 ## 6.3 Sistemski zahtjevi
 | Komponenta  | Minimalni zahtjevi | Preporučeni zahtjevi |
@@ -322,7 +321,7 @@ S obzirom na to da se igra temelji na klasičnim FPS naslovima iz ranih 1990-ih,
 | CPU  | Pentium II 233 MHz  | Pentium III 500 MHz|
 | RAM  | 64 MB  | 128 MB |
 | GPU  | 8 MB grafička kartica s OpenGL podrškom (npr. RIVA TNT, Voodoo 2)  | 16 MB ili jača OpenGL kartica (npr. Voodoo 3, GeForce 256) |
-| Pohrana  | 500 MB slobodnog prostora  | 1 GB slobodnog prostora |
+| Pohrana  | 500 MB slobodnog prostora  | 500 MB slobodnog prostora |
 | Operacijski sustav  | Windows 95/98/ME/2000, Linux  | Windows 98/2000, Linux |
 
 ## 6.4 Arhitektura igre
@@ -345,9 +344,7 @@ Razvoj igre oslanja se na sljedeće alate i programske biblioteke:
 * **PyGame** – okvir za unos, zvuk i osnovni prikaz
 * **NumPy** – matematičke operacije za RayTracing algoritam
 * **Pillow (PIL)** – manipulacija slikama
-* **PyOpenGL (moguće korištenje)** – dodatne optimizacije renderiranja
 * **Git/GitHub** – verzioniranje i pohrana koda
-* **Blender/Aseprite** – izrada spriteova i 2D modela
 
 ## 6.7 Optimizacija i performanse 
 Kako bi se osigurala optimalna izvedba čak i na starijim uređajima, koriste se sljedeće metode optimizacije:
@@ -357,13 +354,8 @@ Kako bi se osigurala optimalna izvedba čak i na starijim uređajima, koriste se
 * **Precomputed Lighting** – Svjetlosni efekti mogu biti prethodno izračunati za statične objekte radi poboljšanja performansi.
 
 ## 6.8 Sigurnost i zaštita podataka 
-S obzirom na to da je igra single-player, sigurnosni aspekti nisu ključni, no implementirat će se osnovne mjere:
-<br>
-**Sigurno spremanje podataka:** Spremljene igre će se pohranjivati u JSON formatu.
-<br>
-**Provjera integriteta datoteka:** Implementacija jednostavnog hash algoritma kako bi se spriječila neovlaštena izmjena ključnih datoteka.
+S obzirom na to da je igra single-player, sigurnosni aspekti nisu ključni.
  
-
 # 7. Plan razvoja 
 ## 7.1 Ključne točke 
 Glavni cilj: Razviti igru prema zadanim specifikacijama u roku od 10 tjedana. <br> 
