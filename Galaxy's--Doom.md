@@ -62,7 +62,7 @@ Cilj ovog kratkog uvoda je uvesti igrača u situaciju buđenja na brodu i priman
 ### Nivoi (Levels):
 Igra se odvija kroz četiri glavna nivoa smještena unutar svemirskog broda.
 
-* Level 1: Labirint s crvenim svjetlima. 
+* Level 1: Labirint s crvenim svjetlima. / Uvodni level
  Neprijatelji: Mutirani štakori i klonovi posade. 
  Cilj: Doći do mosta broda.
 
@@ -74,11 +74,11 @@ Igra se odvija kroz četiri glavna nivoa smještena unutar svemirskog broda.
  Neprijatelji: Umorni madraci i fanatični toasteri. 
  Cilj: Doći do mosta broda.
 
-* Level 3 (ekstenzija): Labirint s bijelim svjetlima.
+* Level 4: Labirint s bijelim svjetlima.
   Neprijatelji: Veliki paraziti. 
  Cilj: Doći do mosta broda.
 
-* Level 4: Područje koje vodi do komandnog mosta s zelenim svjetlima. 
+* Level 5: Područje koje vodi do komandnog mosta s zelenim svjetlima. 
  Neprijatelj: Vogon (Big Boss). 
  Cilj: Poraziti Vogona.
 
@@ -114,9 +114,6 @@ Nagrade:
 * Power-upovi: Pronalaženje privremenih poboljšanja kao što su regeneracija zdravlja, dvostruka šteta (na 5-10 sekundi) i neranjivost (na kraće vrijeme).
 
 * Završetak priče: Uspješno spašavanje broda i oslobađanje posade.
-
-Dodatne mogućnosti (ako se implementiraju):
-Endless Mode: Ako se implementira, nagrade bi uključivale bilježenje rezultata na semaforu (scoreboard) na temelju vremena preživljavanja i broja uništenih neprijatelja. Tijekom endless moda, mogla bi postojati postupna regeneracija zdravlja kako bi se produžilo preživljavanje.
  
 ## 2.4 Sučelje i korisničko iskustvo 
 Pregled sučelja i shema upravljanja. 
