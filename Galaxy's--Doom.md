@@ -97,7 +97,7 @@ Izazovi:
 
 * Snalaženje u labirintskom okruženju: Navigacija kroz isprepletene prostorije svemirskog broda.
 
-* Borba protiv bossa (Vogon) i eventualnih mini-bossova: Suočavanje s moćnijim neprijateljima koji zahtijevaju strateško korištenje oružja i izmicanja.
+* Borba protiv bossa (Vogon) i mini-bossa: Suočavanje s moćnijim neprijateljima koji zahtijevaju strateško korištenje oružja i izmicanja.
 
 * Uvodni nivo s dezorijentirajućim efektima i invertnim kontrolama: Prevladavanje početne zbunjenosti.
 
@@ -106,7 +106,7 @@ Nagrade:
 
 * Pristup novim oružjima: Pronalaženje ili dobivanje dodatnih oružja s različitim funkcijama.
 
-* Power-upovi: Pronalaženje privremenih poboljšanja kao što su regeneracija zdravlja, dvostruka šteta (na 5-10 sekundi) i neranjivost (na kraće vrijeme).
+* Power-upovi: Pronalaženje privremenih poboljšanja kao što je neranjivost (na 5 sekundi).
 
 * Završetak priče: Uspješno spašavanje broda i oslobađanje posade.
  
@@ -114,13 +114,11 @@ Nagrade:
 Pregled sučelja i shema upravljanja. 
 Sučelje (HUD - Heads-Up Display):
 * Health bar: Grafički prikaz Arthurovog trenutnog zdravlja.
-* Prikaz trenutno odabranog oružja: Ikona ili tekstualni naziv trenutno aktivnog oružja.
-* Crosshair (Nišan): Statički nišan u središtu ekrana za ciljanje. (ukoliko se odlučimo za ovo i da li se paše uz dizajn) 
+* Crosshair (Nišan): Statički nišan u središtu ekrana za ciljanje. ////////
 * Interakcijski prompt: Tekstualna poruka (npr., "Pritisnite E za interakciju") kada je igrač u blizini interaktivnog objekta.
 * Tekstualni prozor za dijaloge: Prozor u kojem se prikazuje tekst dijaloga s Marvinom.
 * Indikator cooldown-a za Dash: Vizualni prikaz spremnosti mogućnosti izmicanja.
-* Dodatno za Endless Mode (ako postoji): Timer i prikaz trenutnog rezultata.
-* Prikaz power-upova: Ikone ili tekstualne oznake aktivnih power-upova i preostalog trajanja.
+* Prikaz power-upova: Ikona i tekstualna oznaka aktivnig power-upa i preostalog trajanja.
 
 Shema upravljanja (Control Scheme - Prvo lice):
 * Kretanje: WASD tipke.
