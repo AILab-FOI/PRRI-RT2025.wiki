@@ -51,40 +51,33 @@ Dash ima kratki period hlađenja (cooldown).
 Igrač interagira s označenim elementima gledanjem u njih i pritiskom na tipku "E". Ovo se koristi za razgovor, aktiviranje mehanizama za rješavanje puzzli, otvaranje vrata i druge interakcije.
 
 ## 2.2 Progresija igre 
-Kako se napreduje kroz igru (nivoi, priča, itd.).
-
-### Uvodni Nivo (Trippy Start):
-
-Prvi nivo igre počinje s dezorijentirajućim vizualnim efektima, uključujući nagle promjene FOV-a i izobličenja okoline.
-Kontrole kretanja i/ili nišanjenja mogu biti privremeno invertirane.
-Cilj ovog kratkog uvoda je uvesti igrača u situaciju buđenja na brodu i primanje prvih uputa. Vizualni efekti i kontrole se normaliziraju na drugom nivou.
+Kroz igru se napreduje da se svi neprijatelji pobijede na nivou i tako se prelazi na sljedeći level.
 
 ### Nivoi (Levels):
-Igra se odvija kroz pet glavna nivoa smještena unutar svemirskog broda.
+Igra se odvija kroz Uvodni nivo i tri glavna nivoa smještena unutar svemirskog broda.
 
 * Uvodni Nivo (Trippy Start):
 
-Prvi nivo igre počinje s dezorijentirajućim vizualnim efektima, uključujući nagle promjene FOV-a i izobličenja okoline.
-Igrač nema pištolj u ruci i cilj mu je pokupiti oružje i proći kroz vrata na drugi nivo.
-Cilj ovog kratkog uvoda je uvesti igrača u situaciju buđenja na brodu. Vizualni efekti i kontrole se normaliziraju na drugom nivou.
+  Prvi nivo igre počinje s dezorijentirajućim vizualnim efektima, uključujući nagle promjene FOV-a i izobličenja okoline.
+  Igrač nema pištolj u ruci i cilj mu je pokupiti oružje i proći kroz vrata na drugi nivo.
+  Cilj ovog kratkog uvoda je uvesti igrača u situaciju buđenja na brodu. Vizualni efekti i kontrole se normaliziraju na drugom nivou.
 
-* Level 2: Labirint s plavim svjetlima. 
- Neprijatelji: Droidi računovođe i mutirani jazavci. 
- Cilj: Doći do mosta broda.
+* Level 2: Mračni, klaustrofobični hodnici.
+  Neprijatelji: Mutirani štakori i klonovi posade.
+  Cilj: Doći do eksperimentalnih laboratorija.
 
-* Level 3: Labirint sa žutim svjetlima. 
- Neprijatelji: Umorni madraci i fanatični toasteri. 
- Cilj: Doći do mosta broda.
+* Level 3: Podijeljen na dva dijela.
+  **Dio 1: Eksperimentalni laboratoriji broda.**
+  Neprijatelji: Umorni madraci i fanatični toasteri.
+  **Dio 2: Medicinski odjel.**
+  Neprijatelji: Paraziti.
+  Cilj (za cijeli Level 3): Doći do zapovjednog mosta broda.
 
-* Level 4: Labirint s bijelim svjetlima.
-  Neprijatelji: Veliki paraziti. 
- Cilj: Doći do mosta broda.
+* Level 4: Zapovjedni most broda, mjesto konačne bitke.
+  Neprijatelj (Big Boss): Vogon.
+  Cilj: Poraziti Vogona.
 
-* Level 5: Područje koje vodi do komandnog mosta s zelenim svjetlima. 
- Neprijatelj: Vogon (Big Boss). 
- Cilj: Poraziti Vogona.
-
-Priča (Story):
+### Priča (Story):
 Priča se odvija kroz dijaloge s Marvinom (prijateljskim robotom) koji vodi Arthura kroz brod i daje mu upute.
 Napredak kroz nivoe prati narativ o spašavanju broda i oslobađanju posade od Vogona i preuzimatelja.
 Na kraju igre, nakon poraza Vogona, Arthur je proglašen kapetanom broda, što ga iznenađuje, a završava s njegovom karakterističnom željom za čajem.
