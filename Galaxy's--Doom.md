@@ -40,15 +40,15 @@ Pogled igrača kontrolira se pomicanjem miša. Horizontalno pomicanje miša mije
 3. Pucanje:
 Igrač puca iz trenutno opremljenog oružja pritiskom na lijevu tipku miša.
 Smjer pucnja određen je trenutnom orijentacijom kamere (pogleda igrača).
-Različita oružja imat će različite karakteristike (brzina paljbe, oštećenje, tip projektila, potrošnja streljiva, animacije prvog lica, "space age" dizajn). Dodatna oružja bi mogla uključivati sačmaricu, snajper, lanser projektila i druga tematski prikladna oružja.
-Igrač će također u svakom trenutku zati koliki broj neprijatelja se nalazi na razini, u donjem desnom kutu će mu biti prikazan brojač neprijatelja koji će se smanjivati svaki puta kada je neprijatelj poražen. 
+Različita oružja imat će različite karakteristike (brzina paljbe, oštećenje, tip projektila, animacije prvog lica, "space age" dizajn). Oružja uključuju pištolj, mitraljez i plazma pištolj.
+Igrač će također u svakom trenutku zati koliki broj neprijatelja se nalazi na razini, u donjem desnom kutu će mu biti prikazan brojač neprijatelja koji će se smanjivati svaki puta kada je neprijatelj poražen. Potrebno je ubiti sve neprijatelja kako bi prelazak na novi level bio moguć.
 
 4. Izmicanje (Dash):
 Pritiskom na tipku Space igrač izvodi brzi kratki trzaj (dash) u smjeru u kojem se trenutno kreće.
 Dash ima kratki period hlađenja (cooldown).
 
 5. Interakcija s okolinom (Interaction):
-Igrač interagira s označenim elementima gledanjem u njih i pritiskom na tipku E (ili drugu odabranu tipku). Ovo se koristi za razgovor, aktiviranje mehanizama za rješavanje puzzli, otvaranje vrata i druge interakcije
+Igrač interagira s označenim elementima gledanjem u njih i pritiskom na tipku "E". Ovo se koristi za razgovor, aktiviranje mehanizama za rješavanje puzzli, otvaranje vrata i druge interakcije.
 
 ## 2.2 Progresija igre 
 Kako se napreduje kroz igru (nivoi, priča, itd.).
@@ -60,11 +60,13 @@ Kontrole kretanja i/ili nišanjenja mogu biti privremeno invertirane.
 Cilj ovog kratkog uvoda je uvesti igrača u situaciju buđenja na brodu i primanje prvih uputa. Vizualni efekti i kontrole se normaliziraju na drugom nivou.
 
 ### Nivoi (Levels):
-Igra se odvija kroz četiri glavna nivoa smještena unutar svemirskog broda.
+Igra se odvija kroz pet glavna nivoa smještena unutar svemirskog broda.
 
-* Level 1: Labirint s crvenim svjetlima. / Uvodni level
- Neprijatelji: Mutirani štakori i klonovi posade. 
- Cilj: Doći do mosta broda.
+* Uvodni Nivo (Trippy Start):
+
+Prvi nivo igre počinje s dezorijentirajućim vizualnim efektima, uključujući nagle promjene FOV-a i izobličenja okoline.
+Igrač nema pištolj u ruci i cilj mu je pokupiti oružje i proći kroz vrata na drugi nivo.
+Cilj ovog kratkog uvoda je uvesti igrača u situaciju buđenja na brodu. Vizualni efekti i kontrole se normaliziraju na drugom nivou.
 
 * Level 2: Labirint s plavim svjetlima. 
  Neprijatelji: Droidi računovođe i mutirani jazavci. 
