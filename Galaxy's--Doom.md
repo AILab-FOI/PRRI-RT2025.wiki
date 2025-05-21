@@ -64,9 +64,9 @@ Igra se odvija kroz Uvodni nivo i tri glavna nivoa smještena unutar svemirskog 
   Neprijatelji: Mutirani štakori i klonovi posade.
   Cilj: Doći do medicinskog odjela.
 
-* Level 3: Mračni, klaustrofobični hodnici.
-  Neprijatelji: Mutirani štakori i klonovi posade.
-  Cilj: Doći do eksperimentalnih laboratorija.
+* Level 3: Hladni, sterilni dijelovi broda. 
+  Neprijatelji: droidi računovođe, mutirani jazavci.
+  Cilj: doći do eksperimentalnog laobratorija broda.
 
 * Level 4: Podijeljen na dva dijela.
   **Dio 1: Eksperimentalni laboratoriji broda.**
