@@ -14,7 +14,7 @@ Igra prati **Arthura Denta**, nesretnog putnika kroz svemir, koji se nađe zarob
 ## 1.2 Jedinstvenost 
 Ono što Galaxy’s Doom čini posebnom je **kombinacija klasične FPS mehanike, RayTracing osvjetljenja i humoristične SF priče.** <br>
 •	**RayTracing u retro stilu** – Igra koristi realističnu 3D estetiku, osvjetljenje je napredno i realističko, donoseći novi vizualni doživljaj u klasični FPS format.<br>
-•	**Apsurdni humor** – Inspiriran djelima Douglasa Adamsa, igra nudi satiričan pogled na birokraciju, s neprijateljima poput droida računovođa i Vogonskih administrativnih zapisa koji eksplodiraju u lice.<br>
+•	**Apsurdni humor** – Inspiriran djelima Douglasa Adamsa, igra nudi satiričan svemir u kojem depresivni madraci tonu na protivnike poput olovnih oblaka tuge i Vogonskih administrativnih zapisa lete zrakom u obliku papirnatih shurikena. <br>
 •	**Interaktivne zagonetke** – Osim borbe, igrači će se morati snalaziti kroz administrativne prepreke, poput popunjavanja formulara za otvaranje vrata ili borbe s AI recepcionerima.<br>
 •	**Stilizirana space-age estetika** – Vizuali kombiniraju neonske boje, reflektivne metalne površine i retro futurizam kako bi stvorili jedinstvenu atmosferu.<br>
 
@@ -56,24 +56,26 @@ Kroz igru se napreduje da se svi neprijatelji pobijede na nivou i tako se prelaz
 ### Nivoi (Levels):
 Igra se odvija kroz Uvodni nivo i tri glavna nivoa smještena unutar svemirskog broda.
 
-* Uvodni Nivo (Trippy Start):
-
-  Prvi nivo igre počinje s dezorijentirajućim vizualnim efektima, uključujući nagle promjene FOV-a i izobličenja okoline.
-  Igrač nema pištolj u ruci i cilj mu je pokupiti oružje i proći kroz vrata na drugi nivo.
-  Cilj ovog kratkog uvoda je uvesti igrača u situaciju buđenja na brodu. Vizualni efekti i kontrole se normaliziraju na drugom nivou.
+* Level 1 (Trippy Start): Bijeli zidovi s mrljama krvi. 
+  Izazov: Dezorijentirajućim vizualnim efektima, uključujući nagle promjene FOV-a i izobličenja okoline.
+  Cilj: Pokupiti oružje i proći kroz vrata na drugi nivo.
 
 * Level 2: Mračni, klaustrofobični hodnici.
   Neprijatelji: Mutirani štakori i klonovi posade.
+  Cilj: Doći do medicinskog odjela.
+
+* Level 3: Mračni, klaustrofobični hodnici.
+  Neprijatelji: Mutirani štakori i klonovi posade.
   Cilj: Doći do eksperimentalnih laboratorija.
 
-* Level 3: Podijeljen na dva dijela.
+* Level 4: Podijeljen na dva dijela.
   **Dio 1: Eksperimentalni laboratoriji broda.**
-  Neprijatelji: Umorni madraci i fanatični toasteri.
-  **Dio 2: Medicinski odjel.**
+  Neprijatelji: Depresivni madraci i fanatični toasteri.
+  **Dio 2: Biološki izolacijski sektor.**
   Neprijatelji: Paraziti.
-  Cilj (za cijeli Level 3): Doći do zapovjednog mosta broda.
+  Cilj (za cijeli Level 4): Doći do zapovjednog mosta broda.
 
-* Level 4: Zapovjedni most broda, mjesto konačne bitke.
+* Level 5: Zapovjedni most broda, mjesto konačne bitke.
   Neprijatelj (Big Boss): Vogon.
   Cilj: Poraziti Vogona.
 
@@ -91,7 +93,7 @@ Otključavanje nove puške: Nova oružja bit će dostupna igraču kroz istraživ
 Vrste izazova i nagrada za igrača. 
 
 Izazovi:
-* Borba protiv raznovrsnih neprijatelja: Suočavanje s mutiranim štakorima, klonovima posade, droidima računovođama, mutiranim jazavcima, umornim madracima, fanatičnim tosterima i velikim parazitima, svaki sa svojim jedinstvenim napadima i ponašanjem.
+* Borba protiv raznovrsnih neprijatelja: Suočavanje s mutiranim štakorima, klonovima posade, mutiranim jazavcima, depresivni madracima, fanatičnim tosterima i velikim parazitima, svaki sa svojim jedinstvenim napadima i ponašanjem.
 
 * Rješavanje zagonetki: Korištenje logike i interakcija s okolinom za prevladavanje prepreka i otvaranje prolaza.
 
@@ -99,7 +101,7 @@ Izazovi:
 
 * Borba protiv bossa (Vogon) i mini-bossa: Suočavanje s moćnijim neprijateljima koji zahtijevaju strateško korištenje oružja i izmicanja.
 
-* Uvodni nivo s dezorijentirajućim efektima i invertnim kontrolama: Prevladavanje početne zbunjenosti.
+* Uvodni level s dezorijentirajućim efektima i izobličenjima okoline: Prevladavanje početne zbunjenosti, pokupiti prvo oružje.
 
 Nagrade:
 * Napredak u priči i otključavanje novih nivoa: Uspješno prolazak kroz nivoe i interakcija s Marvinom vode do napretka u narativu i otključavaju pristup novim dijelovima broda.
@@ -114,7 +116,7 @@ Nagrade:
 Pregled sučelja i shema upravljanja. 
 Sučelje (HUD - Heads-Up Display):
 * Health bar: Grafički prikaz Arthurovog trenutnog zdravlja.
-* Crosshair (Nišan): Statički nišan u središtu ekrana za ciljanje. ////////
+* Crosshair (Nišan): Statički nišan u središtu ekrana za ciljanje. 
 * Interakcijski prompt: Tekstualna poruka (npr., "Pritisnite E za interakciju") kada je igrač u blizini interaktivnog objekta.
 * Tekstualni prozor za dijaloge: Prozor u kojem se prikazuje tekst dijaloga s Marvinom.
 * Indikator cooldown-a za Dash: Vizualni prikaz spremnosti mogućnosti izmicanja.
@@ -179,18 +181,17 @@ Marvin kimne. „Naravno. Moji sustavi su odmah prepoznali tvoju identifikaciju.
 
 Arthur otvori usta, zatim ih zatvori, a onda samo stisne šake. „Znači, sve ovo vrijeme… Mogao si mi reći da sam kapetan? Onda bih imao pristup komandama! Mogli smo riješiti stvari puno brže! I… i…“
 
-U tom trenutku, iz dubina broda polako se pojavljuje njegova posada, iscrpljena i zbunjena, ali živa. Jedan od časnika pogleda Arthura s očekivanjem u očima. „Kapetane… što sada?“
-
-Arthur pogleda prema njima. Duboko udahne, razmisli na trenutak i slegne ramenima. „Mislim da nam je prva naredba… pronaći čaj.“
+Duboko udahne, razmisli na trenutak i slegne ramenima. „Mislim da nam je prva naredba… pronaći čaj.“
 Marvin uzdahne. „Oh, divno. Još jedna avantura osuđena na propast.“
 
 ## 3.2 Postavke svijeta 
 Svijet igre je svemirski brod "Beskonačna Beznađe", koji je u kaotičnom stanju nakon napada Vogona. Igrač prolazi kroz niz povezanih prostorija-labirinta, gdje svaki nivo ima drugačiju atmosferu i boju osvjetljenja:
-* 	Level 1 (crvena svjetla): Mračni, klaustrofobični hodnici. Neprijatelji: mutirani štakori (crvene boje, spremni da ugrizu), klonirani bivši članovi posade (naoružani puškama).
-* 	Level 2 (plava svjetla): Hladni, sterilni dijelovi broda. Neprijatelji: droidi računovođe (bacaju papire kao oružje), mutirani jazavci (napadaju u trku spremni na smrtnosni ugriz).
-* 	Level 3 (žuta svjetla): Eksperimentalni laboratoriji broda. Neprijatelji: umorni madraci (skaču na igrača), fanatični toasteri (ispaljuju tosteve).
-* 	Level 3 (ekstenzija) (bijela svjetla): Medicinski odjel. Neprijatelji: paraziti (pokušavaju zaraziti igrača svojom otrvnom slinom).
-* 	Level 4 (zelena svjetla): Zapovjedni most broda, mjesto konačne bitke. Neprijatelj: Vogon (glavni boss).
+* 	Level 1 (crvena svjetla): Zidovi, nekad bijeli, sada su obliveni krvlju. Izobličena stvarnost, igrač je obuzet zbunjenošću i nelagodom.
+        Level 2 (plava svijetla): Mračni, klaustrofobični hodnici. Neprijatelji: mutirani štakori (crvene boje, spremni da ugrizu).
+* 	Level 3 (bijela svjetla): Hladni, sterilni dijelovi broda. Neprijatelji: klonirani bivši članovi posade (naoružani puškama), mutirani jazavci (napadaju u trku spremni na smrtnosni ugriz).
+* 	Level 4 (žuta svjetla): Eksperimentalni laboratoriji broda. Neprijatelji: depresivni madraci (skaču na igrača), fanatični toasteri (ispaljuju tosteve).
+* 	Level 4 (ekstenzija): Neprijatelji: paraziti (pokušavaju zaraziti igrača svojom otrvnom slinom).
+* 	Level 5 (zelena svjetla): Zapovjedni most broda, mjesto konačne bitke. Neprijatelj: Vogon (glavni boss).
 
 ## 3.3 Likovi 
 Arthur Dent (glavni lik igre) – Nesretni, zbunjeni protagonist, koji samo želi popiti čaj, ali umjesto toga mora spašavati svemirski brod.
@@ -199,7 +200,7 @@ Marvin (NPC asistent) – Depresivni, sarkastični robot, koji istovremeno poma�
 
 Vogon – Glavni antagonist, okrutan birokrat koji želi uništiti brod radi postavljanja svemirskog hyper-bypassa.
 
-Neprijatelji – Mutirani štakori, klonovi bivše posade, droidi računovođe, mutirani jazavci, madraci, toasteri, paraziti.
+Neprijatelji – Mutirani štakori, klonovi bivše posade, mutirani jazavci, depresivni madraci, toasteri, paraziti.
 
 
 
@@ -232,7 +233,6 @@ Inspiracija:
 **Neprijatelji**
 * Mutirani štakori – Četveronožni stvorovi s velikim crvenim očima, crvenom dlakom, velikim kandžama te zubima spremnima na ugriz .
 * Klonirani članovi posade – Izgledaju kao normalni ljudi, ali se ponašaju kao zombiji s beživotnim pogledima.
-* Droidi računovođe – Metalni humanoidni roboti s elektroničkim kalkulatorima umjesto glava, bacaju papire koji eksplodiraju.
 * Mutirani jazavci – Četveronožni mutanti jazavaca s plavim opasnim očima i velikim zubima koji sadrže smrtonosan otrov.
 * Fanatični toasteri – Mali, skakutavi roboti koji izbacuju užarene tostove kao projektile.
 * Depresivni madraci - Kolosalna bića od tkanine i tuge bacaju se naprijed poput mrtve težine katapultirane iz sna i drobe sve pred sobom, ostavljajući za sobom trag beznađa i spljoštenih nada.
@@ -241,27 +241,32 @@ Inspiracija:
 ## 4.3 Dizajn okruženja 
 Svemirski brod Beskonačna Beznađe podijeljen je na nekoliko različitih sektora, od kojih svaki ima jedinstveni vizualni identitet.
 
-**1. Hodnici broda (Level 1)**
-* Tamni metalni paneli s povremenim crvenim alarmnim svjetlima.
+**1. Zapuštena prostorija broda (Level 1)**
+* Bijeli zidovi sa crvenim osvijetljenjem. 
+* Izobličena stvarnost, igrač je obuzet zbunjenošću i nelagodom.
+* Zidovi su puni tragovca krvi od bitke protiv Vogona koji su napali svemirski brod.
+
+**2. Hodnici broda (Level 1)**
+* Tamni metalni paneli s povremenim plavim alarmnim svjetlima.
 * RayTracing efekti stvaraju duge, jezive sjene.
 * Zidovi su puni djelomično nečitljivih birokratskih dokumenata zalijepljenih trakom.
 
-**2. Tehnički odjel (Level 2)**
-* Sterilno, hladno-plavo osvjetljenje s reflektirajućim metalnim podovima.
+**3. Tehnički odjel (Level 2)**
+* Sterilno, bijelo osvjetljenje s reflektirajućim metalnim podovima.
 * Oprema i kablovi vise sa zidova, povremeno iskriče.
 * Monitori stalno prikazuju besmislene birokratske upute.
 
-**3. Eksperimentalni laboratoriji (Level 3)**
+**4. Eksperimentalni laboratoriji (Level 4)**
 * Zidovi od prozirnih materijala, unutar kojih su nepoznati entiteti u staklenim komorama.
 * Osvjetljenje je žuto i povremeno treperi, kao da sustav gubi struju.
 * Podovi su ispunjeni tragovima nepoznatih bića.
 
-**4. Medicinski sektor (Level 3 - ekstenzija)**
-* Zidovi su čisto bijeli, s povremenim crvenim mrljama koje sugeriraju nesreće.
-* Holografske projekcije pacijenata povremeno iskaču iz zidova i "pokušavaju razgovarati".
+**5. Biološki izolacijski sektor (Level 4 - ekstenzija)**
+* Zidovi od prozirnih materijala, unutar kojih su nepoznati entiteti u staklenim komorama.
+* Osvjetljenje je žuto i povremeno treperi, kao da sustav gubi struju.
 * Glavni problem su paraziti koji iskaču iz ventilacija.
 
-**5. Zapovjedni most (Level 4 – Boss fight)**
+**6. Zapovjedni most (Level 5 – Boss fight)**
 * Masivni panoramski prozori s pogledom na svemir, ali zvijezde povremeno nestaju zbog kvarova u sustavu.
 * Dominiraju zeleni tonovi, boje koje se povezuju s Vogonima.
 * U centru prostorije nalazi se ogroman ekran na kojem Vogon čita svoju poeziju kao napad na igrača.
@@ -357,7 +362,7 @@ Glavni cilj: Razviti igru prema zadanim specifikacijama u roku od 10 tjedana. <b
 • Dokumentirati razvoj u GitHub repozitoriju. <br>
 • Izraditi završnu prezentaciju projekta. <br>
 
-![Gatogram projekta](https://github.com/AILab-FOI/PRRI-RT2025/blob/main/resources/Online%20Gantt%2020250403.png) <br>
+![Gatogram projekta](https://github.com/AILab-FOI/PRRI-RT2025/blob/344331f3047dbd4031e0b7b97ccf3c80981b85a2/resources/Online%20Gantt%2020250403.png) <br>
 
 | Tjedan (od početka nastave) | Aktivnost                             | Opis |
 |----------------------------|--------------------------------------|------|
