@@ -187,7 +187,7 @@ Marvin uzdahne. „Oh, divno. Još jedna avantura osuđena na propast.“
 ## 3.2 Postavke svijeta 
 Svijet igre je svemirski brod "Beskonačna Beznađe", koji je u kaotičnom stanju nakon napada Vogona. Igrač prolazi kroz niz povezanih prostorija-labirinta, gdje svaki nivo ima drugačiju atmosferu i boju osvjetljenja:
 * 	Level 1 (crvena svjetla): Zidovi, nekad bijeli, sada su obliveni krvlju. Izobličena stvarnost, igrač je obuzet zbunjenošću i nelagodom.
-        Level 2 (plava svijetla): Mračni, klaustrofobični hodnici. Neprijatelji: mutirani štakori (crvene boje, spremni da ugrizu).
+* Level 2 (plava svijetla): Mračni, klaustrofobični hodnici. Neprijatelji: mutirani štakori (crvene boje, spremni da ugrizu).
 * 	Level 3 (bijela svjetla): Hladni, sterilni dijelovi broda. Neprijatelji: klonirani bivši članovi posade (naoružani puškama), mutirani jazavci (napadaju u trku spremni na smrtnosni ugriz).
 * 	Level 4 (žuta svjetla): Eksperimentalni laboratoriji broda. Neprijatelji: depresivni madraci (skaču na igrača), fanatični toasteri (ispaljuju tosteve).
 * 	Level 4 (ekstenzija): Neprijatelji: paraziti (pokušavaju zaraziti igrača svojom otrvnom slinom).
